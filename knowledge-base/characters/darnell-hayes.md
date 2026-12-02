@@ -20,7 +20,7 @@
 | **Occupation** | Kingdom enforcer, interrogator |
 | **Status** | Active |
 | **First Appearance** | Chapter 12 |
-| **Last Appearance** | Interlude LTN.3 |
+| **Last Appearance** | Interlude PB.1 (unnamed) |
 
 ## Background
 
@@ -167,6 +167,8 @@ He carries a snub-nosed handgun described as "almost toyetic" in its rounded app
     **Role:** Supporting
 
     After the Stinger attacks Dead Drop and Rush Order in an alley (DC.4), Dead Drop reads three or four stacked power signatures inside the creature, including "Polygraph's butt-buddy" - Mr. Nothing - the Auditors' first hard link between the creature and the Kingdom. In Interlude LTN.3, Mrs. Zygote reveals her two prepared cell lines are Mr. Nothing and Deathgirl; Darnell provided the samples "three years ago, in a different room, for a different reason." He is present for the Project Bullfrog presentation. On the leadership call about [Dufay](dufay.md), his only words are that it is in his city, so "it stays managed. I don't want it near Kensington. We have people there." Sam later concludes (her inference, unconfirmed by any Kingdom character) that Vysera is grown from Mr. Nothing's cells.
+
+    In Interlude PB.1, a man with darker skin and shiny glasses in the Kingdom van (tagged as Mr. Nothing; unnamed on the page) shines a bright light that soothes Dufay, who notes that he "smells like me." In Chapter 297, Monkey Business passes along, off the record, that Snake Oil's analysis of Vysera points to a nullifier and to Mr. Nothing; the lab found an adult male donor's DNA in it. Ghostwriter's reading of the Bullfrog notebooks (303) shows that Mr. Nothing's contribution keeps Dufay's body from rejecting each newly grown power organ - "a cast. For your guts."
 
 ## Trivia
 

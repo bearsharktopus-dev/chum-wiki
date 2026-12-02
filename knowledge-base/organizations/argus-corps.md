@@ -12,7 +12,7 @@
 | **Founded** | Late April 2025 |
 | **Disbanded** | Active |
 | **Headquarters** | Philadelphia (government building with cubicles on the surface level and underground training facility; maintains multiple safehouses including one in Fishtown) |
-| **Leader(s)** | Patriot (Richard Johnson) - field leader; Councilwoman Maya Richardson - former political overseer (removed April 2026) |
+| **Leader(s)** | Patriot (Richard Johnson) - leader; Councilwoman Maya Richardson - former political overseer (removed April 2026) |
 | **Parent Organization** | Philadelphia City Government, operating under NSRA Special Directive 14-B |
 | **Jurisdiction** | Philadelphia, Pennsylvania (city-level) |
 | **First Appearance** | Interlude MR.4 (recruitment); Chapter 160 (public announcement) |
@@ -67,6 +67,10 @@ Sam and Amelia, as "Remora" and "Stingray," intercepted Alice-as-Maya during a c
 
 Following political pressure - Rachel Small's parent coalition, Inquirer coverage, the Bellwether raid, and growing federal anxiety - Councilman Davis built a five-member coalition to transfer Argus Corps oversight away from Richardson. Silverstein co-sponsored the motion. Oversight formally transitioned on April 1st, stripping Richardson of her legal paramilitary capability, surveillance powers, and ability to direct operations. Richardson privately assessed the loss as "not fatal," noting she had built the Kingdom's Philadelphia operation before Argus Corps existed and had deliberately assembled the team with incompatible personalities. She subsequently resigned from City Council and announced her return as the superhero Stormrise.
 
+### Relaunch (September 2026)
+
+Patriot relaunched Argus Corps at a City Hall community meeting on September 30, 2026, with a new roster - Parabellum, Razor (Rashad Jackson), and Lady Blitzkrieg - and announced a working partnership with the Philadelphia Police Department backed by the Mayor, the Police Commissioner, and Councilman Silverstein, along with an explicitly anti-vigilante line (Ch. 293). See the Book 19 section below.
+
 ## Structure
 
 The team's legal framework grants detention powers but not arrest powers. Operations are nominally subject to civilian oversight, body cameras, and NSRA reporting, though off-the-books operations have occurred.
@@ -78,9 +82,12 @@ Headquarters staff includes Marcus (security guard), Rosario (dispatch), Jenkins
 | Name | Role | Status |
 |---|---|----|
 | Richard Johnson / Patriot | Field Leader | Active |
-| Jasmine Perez / Turbo Jett | Member; de facto PR representative | Active |
-| Joshua Pleasants / Miasma | Member; secretly a mole working with Sam Small | Active |
-| Andrew Mitchell / Captain Devil (Captain Jersey Devil) | Member | Active |
+| Parabellum | Member (relaunched roster, 2026); rifle and pistol | Active |
+| Rashad Jackson / Razor | Member (relaunched roster, 2026); formerly of the Penn Street Pups | Active |
+| Lady Blitzkrieg | Member (relaunched roster, 2026); blond, white armor with a red-and-blue lightning emblem, baton; powers not shown | Active |
+| Jasmine Perez / Turbo Jett | Former member; de facto PR representative | Departed (per Sam, left to work with Davis; whereabouts unclear as of Ch. 308) |
+| Joshua Pleasants / Miasma | Former member; secretly a mole working with Sam Small | Departed (per Sam, went home) |
+| Andrew Mitchell / Captain Devil (Captain Jersey Devil) | Former member | Departed (per Sam, left to work with Davis; whereabouts unclear as of Ch. 308) |
 | Maya Richardson / Mrs. Zenith | Former Political Overseer (covert Kingdom operative); oversight removed April 2026, subsequently resigned from City Council | Inactive |
 
 ### Internal Investigations
@@ -115,6 +122,12 @@ Stated focus is disrupting Jump/Fly drug networks and combating superhuman crimi
 | Tremont & Fairfax | Legal representation; the law firm is connected to both Argus Corps and Kingdom operations |
 | Pattinson's Pals | Predecessor organization to Patriot's involvement; Bulldozer serves as an informal back-channel contact |
 | Rogue Wave | Declared enemy; Argus Corps raids Rogue Wave distribution points, though these operations may serve Richardson's PR strategy |
+
+??? warning "Book 19: Front Towards Enemy"
+
+    **Relaunch.** The Mayor's office announces that its City Hall community meeting will include remarks from "Argus Corps leadership," which surprises the Auditors; Sam explains that Turbo Jett and Captain Devil left to work with Davis, Miasma went home, and the Pattinson's Pals are not the same group (Ch. 293). On September 30 at Dilworth Park, Patriot takes the stage with Parabellum, Razor, and newcomer Lady Blitzkrieg, announces the PPD partnership, claims credit for removing Maya Richardson, and tells vigilantes to "Take the mask off." When the crowd surges after Zara Khan's glass field goes up, Parabellum orders "HOLD. NOBODY ADVANCES" and then "NOBODY OUT, TOO," turning the police line into a kettle that only breaks when explosions go off north of City Hall (Ch. 293). Patriot asks to take Zara for evaluation and is refused; he sends Parabellum after the sniper, who was [Mr. Weaponry](../characters/mr-weaponry.md) (Ch. 294).
+
+    **Public safety campaign.** Patriot gives a press conference under a new seal with Parabellum at parade rest, invites Miss Megalodon to a public safety ceremony on City Hall plaza on October 10, and repeats the end-of-vigilantes message (Ch. 296). Sam's friend Melissa remembers Parabellum from neighborhood safety walks as "so nice" and thinks she is "next to the wrong guy" (Ch. 296). The ceremony goes ahead without Sam (Ch. 297). Patriot observes Zara Khan's licensure hearing in person (Ch. 308).
 
 ## Trivia
 

@@ -20,7 +20,7 @@
 | **Occupation** | College Student, Superhero Quartermaster / Equipment Specialist |
 | **Status** | Active |
 | **First Appearance** | Chapter 5 |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Chapter 306 |
 
 ## Background
 
@@ -222,6 +222,10 @@ She has grown increasingly confident with the Auditors, taking on field roles an
     After Sam treats Rogue Wave's Dead Drop and Rush Order, Amelia asks why she helped them. She rejects Sam's favor-ledger reasoning ("Rogue Wave doesn't owe you anything. Rush Order might") and sets a rule: when Sam's feet start moving, she texts the chat *while* it's happening. She also asks whether the Auditors are a real superhero team or "your four friends and Derek in a room occasionally solving mysteries." Sam follows the rule through the arc, and Amelia hearts the texts. Amelia plans the team's response to the Stinger: getting Kate's network out of the river-ward corridor, warning the community center's parolees, putting everything in writing to Clara Parker, and nobody going looking for it.
 
     Amelia works the Frankford Creek recon's north periphery with Compass. She gives first aid after the fight and drives the team home in Lily's parents' car. She reads the Red Shocks' "give us targets" as cover, so that half the city assumes whatever they hit next was requested. Since August she has been building Sam's new full-coverage Megalodon suit, which covers boots to throat to wrists, has panels that stiffen on impact, and keeps the shark helmet. She also helps make Maggie's rotor rig follow her movements. After Davis's hearing, she notes that his refusal to name a source protects Clara, "which protects Sam."
+
+    Amelia keeps Maggie's rig out of the Monday vigil ("a crowd is not a runway") (Ch. 293). After City Hall she rebuilds Sam's suit in her parents' basement, posting the holed plate with "I am going to need to talk to somebody about tungsten" (Ch. 297), and returns it at the team briefing with a new, darker plate over the hole - "I talked to somebody about tungsten" - having worked on it since Thursday without sleeping (Ch. 299). The plate takes two more rounds from [Mr. Weaponry](mr-weaponry.md), the City Hall sniper, two days later (Ch. 300). During the lab standoff she fights outside with her whips and trades medical supplies with the Red Shocks' medic ("Ooh, tradesies!"); afterward she won't let anyone touch the whip on the car floor (Ch. 300-301).
+
+    She makes Sam a soft vest from a police-surplus Kevlar panel and two old sports bras, redoes her knee pads, and climbs the bridge beam to mount a camera (Ch. 304). On the Thursday watch she works bullwhips from the high ground against the Kingdom crew, then flushes the pepper spray from Sam's eyes, gives up her scarf for Dufay's wound, and carries his whole nest, egg included, to the animal-control truck. She rides with him to the vet and sits with the egg (Ch. 305), chooses a bird book for his room at the zoo, and tucks Sam's letter into his duffel before the flight (Ch. 306).
 
 ## Trivia
 

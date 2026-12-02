@@ -20,7 +20,7 @@
 | **Occupation** | Distribution Specialist (Rogue Wave); formerly delivery driver and cable installer |
 | **Status** | Active |
 | **First Appearance** | Chapter 158 (Rogue Wave broadcast); Chapter 182 (in person) |
-| **Last Appearance** | Interlude DC.4 |
+| **Last Appearance** | Chapter 297 |
 
 ## Background
 
@@ -129,6 +129,8 @@ His relationship with Sam Small is perhaps the most revealing aspect of his char
     Rush Order narrates Interlude DC.4, set the Saturday before Ch. 283. He and Dead Drop run Jump pills to ten dealers in Fishtown; Rogue Wave's war with the Kingdom "eats everything else," and Monkey Business is "monomaniac" about it. When Renee suspects someone is going soft for only grabbing Kingdom-paid targets, Dean says "This one's all him." Their target is Marcus DeLeon, a Kingdom-paid laborer with a material-manipulation power at a money-laundering construction site guarded by armed workers.
 
     The grab takes eleven seconds, but a firefight follows. Dean disarms the gunmen, taking seven minor grazes, and turns to find Renee down with the creature later known as [Dufay](dufay.md) over her. Two revolver shots into the sky drive it off. Two blocks away Sam, out of costume, treats both of them - saline and gauze for Dean - and leaves Rogue Wave owing her.
+
+    Rush Order rides in the passenger seat of Monkey Business's Camry when Felix Ortega's results are delivered to Sam, greeting her with "Yankety yankety" and calling her "Elisabeth" (Ch. 297). Sam later describes [Mr. Weaponry](mr-weaponry.md), the City Hall sniper, as moving with no tell, "exactly the same as Rush Order" (Ch. 300).
 
 ## Trivia
 

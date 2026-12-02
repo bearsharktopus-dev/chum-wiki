@@ -20,7 +20,7 @@
 | **Occupation** | Superhero, College Student (Temple University) |
 | **Status** | Active |
 | **First Appearance** | Chapter 5 |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Chapter 308 |
 
 ## Background
 
@@ -231,6 +231,12 @@ She holds a strong moral code against lethal force, with PERKS assessments consi
     Interlude LC.1 is told from her point of view during the Frankford Creek recon. Lily is on rescue duty with Moonshot, armed with a slingshot and a bag of steel and glass marbles. When Mr. Polygraph freezes Sam, Derek, and Sundial, Lily uses her push to double her jumps up to the rooftops. She fires glass marbles as warnings and hits Polygraph high in the chest with a steel one. His command doesn't take on her because she covers her ears. She fights off Mrs. Zygote's five faceless pink constructs, which walk at the nearest person with open arms, and suffers alkaline burns on her wrist and ankle. Then [Dufay](dufay.md) drops in front of her. Lily tells him she doesn't want to fight and holds her shot. He stings her palm and flees at her own doubled speed, having copied her push. Sam tells her she can't use it "because you're hurt."
 
     Lily refuses a hospital and has Dr. Demonic treat her. Her power returns after about three hours, and the nodule in her palm stays inert. Demonic offers to waive his fee if he can keep the lump, and she refuses. Moonshot's footage shows Dufay overshooting with Lily's speed and then learning to control it. Lily asks who gave Polygraph his new power. After Davis's testimony and Sam's conclusion about Vysera, she writes that there is part of a person in her hand, and Demonic offered her money for it.
+
+    Lily, at 22, is the one Auditor who does not receive the city's juvenile-licensure review letter (Ch. 294). After Snake Oil asks for the nodule in her hand, she decides she wants to know "what's in me," even if it means everyone learns what is in Derek's medicine (Ch. 295). With a new license and her parents' 2011 Corolla, she drives Sam to the emptied fight-club basement, where Dr. Demonic removes the pea-sized nodule under local anesthetic while Felix Ortega watches. Lily tells Felix, "You make Jump... I'm going to get you arrested." Her push fires involuntarily during the procedure, and she turns down Demonic's thirty-second power-heal: "I love the slow way" (Ch. 296).
+
+    At the Columbus Boulevard frog lab she drives, and she stops Maggie from breaking the beefrog tanks: "They're still animals... Look at him" (Ch. 299). She drives Sam home afterward (Ch. 301). On the conference call about the Bullfrog notebooks she supplies what she knows about Deathgirl, and says, "Somebody should tell Daisy's mom" (Ch. 303).
+
+    Lily and Amelia mount Jordan's cameras under the Tacony-Palmyra Bridge ("he came out to look at us... i said hi") and take the Thursday-afternoon watch (Ch. 304). When the Kingdom arrives, she fires ball bearings from her slingshot into the attackers, drops twelve feet into a parkour roll, and takes a beanbag under the ribs. Sent up the road with her hands up, she shouts "ANIMAL! It's hurt! Call animal control!" despite telling Sam "He's not an animal," then rides with Dufay to the vet (Ch. 305). She reports his move to the Philadelphia Zoo, tells the guards the Kingdom was involved, and sends photos, including a plane speck from a Wawa lot: "that's him i think!!! / or it's somebody going to orlando" (Ch. 306).
 
 ## Trivia
 

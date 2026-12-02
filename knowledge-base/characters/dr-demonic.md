@@ -19,7 +19,7 @@
 | **Occupation** | Underground fight-club medic; metahuman healer |
 | **Status** | Active |
 | **First Appearance** | Chapter 266 (named Chapter 267) |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Chapter 296 |
 
 ## Background
 
@@ -74,6 +74,8 @@ Behind an absurd, fully-committed Frankenstein's-monster costume - green-gray ma
     His curtain continues to do business at the club (Ch. 284). When Kate's Stinger warnings reach him, he has been "buying epinephrine in bulk since the first rumor" (Ch. 285).
 
     When [Dufay](dufay.md) stings Lily Chen, she refuses a hospital and goes to Demonic instead, at an office behind a physical-therapy practice. He finds the puncture surgical and the lump encapsulated and inert, notes her power returned at about three hours, and says it can be removed under local anesthetic - with no fee if he keeps what he takes out. Lily refuses, noting that he wanted it (Ch. 290, 292).
+
+    Demonic tells Felix Ortega that one of Sam's people came to him with "a very unusual little souvenir" from the Stinger, which brings Snake Oil to Sam's door (Ch. 295). With the fight-club circuit moved to West Philly ("a room full of powered people in a basement is a buffet"), he meets Sam and Lily in the empty South Philly basement in full Frankenstein costume, greets Sam as "Superbeast," and removes Lily's nodule under local anesthetic while Felix waits to take it. Lily declines his thirty-second power-heal (Ch. 296).
 
 ## Trivia
 

@@ -234,6 +234,8 @@ Beneath the sharp exterior, Kate grapples with class resentment, feelings of aba
 
     When Furr moves the Thursday card to a borrowed gym in Cobbs Creek, Kate reports that the new venue was packed with new faces, that someone asked her twice about Kill Buddha, and that someone asked about Sam. Her father Liam invites Sam to dinner.
 
+    Kate does not appear on page in the second half of the book. Sam remembers Kate letting her sleep on her bed during an earlier rough stretch as one of the nicest things anyone has done for her (Ch. 303).
+
 ## Trivia
 
 - Kate shaved her head in solidarity when Sam lost her hair from radiation exposure during the Chernobyl crisis.

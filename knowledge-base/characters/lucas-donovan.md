@@ -143,6 +143,8 @@ Professionally, he is direct, authoritative, and comfortable with lethal force, 
 
     At the Frankford Creek culvert under the Betsy Ross Bridge, he is part of the Kingdom cleanup crew (with Mudslide and [Mrs. Zygote](effie-dunham.md)) recovering a discarded, breathing mass shed by [Dufay](dufay.md), covering the north approach by radio. Sam still calls him "Polygraph," noting more scars and salt-and-pepper hair. When Dufay attacks the crew and frostbites Mudslide's arm, he draws but holds fire because of the residential blocks and onlookers. His flashlight finds Sam and he names her "Megalodon" on sight, then shouts "YOU CAN'T MOVE" - the first on-page use of his command power, which freezes Sam, Derek, and Sundial in place. Lily Chen fires warning marbles and then steel ones, hitting him in the stomach and high in the chest; he fires at her roof and begins another command ("Bloodhound, you can't stop thro-") that doubles Derek over but fails on Lily, who covered her ears. Zygote calls him "P" and hurries him into the van, which escapes west. Afterward the Auditors and Titans work out the power's rules: it works on hearing in the same air (his crew wore ear protection), and Sam's paralysis lasted about fifty seconds. They theorize the power came from Fly, as Aaron McKinley's did.
 
+    He does not appear in Part 2 of Book 19. Mr. Antithesis assigns Mr. Weaponry to Project Bullfrog, and the Kingdom crews in the later Dufay operations are led by Weaponry and Mrs. Zygote.
+
 ## Trivia
 
 - Received a toy lie detector for Christmas in 1990 at age five.

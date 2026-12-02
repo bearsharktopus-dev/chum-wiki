@@ -198,6 +198,10 @@ Beneath the measured exterior, Ben struggles with fear he rarely articulates. He
 
     On hearing day, Pop-Pop calls the house once, says one sentence to Ben, and hangs up (Ch. 292).
 
+    While Sam is in the hospital after City Hall, Ben is at the city's Emergency Operations Center, calling from the bathroom twice. He arrives the next morning with her backpack, books, and bagels, having tucked her licensure letter in without comment, and fields a question about whether the cafe pavilion glazing held up against Zara's power (Ch. 294). He is home for dinner when the EOC closes; the city is back to "a regular amount of emergency" (Ch. 296). His method from last February's blizzard break-ins, "People go where it's easy to go," shapes Sam's analysis of Effie's map (Ch. 299). When Aunt Becca reports Abby's 4 AM burner call, he calls it "like a hostage who's also the kidnapper" and asks Sam if she's heard from her cousin; she says no (Ch. 301).
+
+    At the hospital after the bridge fight, hearing about Dufay, he asks "What's his name?" and "Like the composer?" He talks Rachel out of grounding Sam: "She was shot with a _sniper rifle_ two weeks ago... any rule we can give her is... a ritual for our own sanity." Parenting books are for heroin, "not vigilantism" (Ch. 305). He does "Miss Megalodon" in a TV voice at dinner (Ch. 297) and greets Sam on hearing morning with "Big day, huh?" (Ch. 308).
+
 ## Trivia
 
 - Gun sales in Philadelphia spiked 300% following the "Gun Dad" incident. Rogue Wave strategists noted the "spectacle flywheel" effect: gun sales up, Jump sales up, disorder up.

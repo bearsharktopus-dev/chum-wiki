@@ -20,7 +20,7 @@
 | **Occupation** | Leader of Rogue Wave; drug distribution organizer |
 | **Status** | Active |
 | **First Appearance** | Chapter 156 |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Chapter 297 |
 
 ## Background
 
@@ -152,6 +152,11 @@ He respects competence and conviction regardless of faction, calling Sam "even s
 
     Focused on keeping Rogue Wave together while Mr. Antithesis works to acquire Fly for re-powering Mr. Polygraph. Sullivan has acquired Polygraph's lie-detection power via Fly.
 
+??? warning "Book 19: Front Towards Enemy"
+
+    **Role:** Minor
+
+    Through Snake Oil, Rogue Wave's boss lets Sam know he "still talks about" her mother and offers Rachel a divorce-lawyer referral (Ch. 295). Monkey Business then delivers Felix Ortega's lab results in person, driving a silver Camry with Rush Order in the passenger seat, chewing a candy cigarette, and remarking, "I find your mother very frightening." Felix calls him "Larry" and says Larry decides what Rogue Wave tells the world. Off the record - "not an offer. There's no consideration" - Monkey Business tells Sam that Felix kept saying "nullifier," and that since a monster running around his city is bad for business, the name is **Mr. Nothing** (Ch. 297).
 
 ## Trivia
 

@@ -105,6 +105,10 @@ Snake Oil can forcibly extract superpowers from metahumans. He places his hands 
 
     Afterward Rogue Wave canvassed the underground fight club for information - Jackpot (Tomás Reynoso) with Birthday Suit (Mai-Anh Vo) as bodyguard - which Sam read as proof they did not know what had hit Dead Drop (Ch. 284). Dead Drop recovered. Sam's father describes the group as "Ana-caps. Very straightforwardly evil" (Ch. 291).
 
+    **The Jump connection.** Snake Oil (Felix Ortega) approaches Sam Small at the Tacony Community Center after noticing that Vysera's three-hour duration matches Jump's "three hours and fourteen minutes and fifteen seconds," and asks for a sample of the Stinger's nodule (Ch. 295). He attends its removal from Lily Chen's hand (Ch. 296), and his results, delivered by Monkey Business with Rush Order, find that **Vysera is built on Jump's catalyst** plus an adult male's DNA. Off the record, Monkey Business names **Mr. Nothing** as the likely donor, since a monster in his city is bad for business (Ch. 297).
+
+    **Losses.** The Stinger takes the wall-clinging power of a Rogue Wave Fly courier, Sticky Fingers, at a drop under the El (Interlude CM.3). The Boston Red Shocks' raid campaign hits a Rogue Wave stash house in Kensington and blows another with fireworks after neighbors are evacuated, leaving "WE SELL POISON TO CHILDREN" spray-painted (Ch. 297). Nineteen cars' tires are slashed at a Roosevelt Boulevard used-car lot that Sam believes launders for Rogue Wave (Ch. 306). The Kingdom's Mrs. Zygote later says she harvested most of her specimens by luring the Stinger toward known Rogue Wave hideouts (Interlude ???).
+
 ## Trivia
 
 - Monkey Business respects Sam Small for consistently sticking to her principles, even in direct opposition to Rogue Wave.

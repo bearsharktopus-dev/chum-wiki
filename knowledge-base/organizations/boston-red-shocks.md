@@ -14,7 +14,7 @@
 | **Headquarters** | Basement of a used bookstore in Allston, Boston, MA; secondary training facility in a condemned factory in Everett, MA |
 | **Leader(s)** | [The Colonel (Faith Chun)](../characters/faith-chun.md) |
 | **Parent Organization** | N/A (loosely affiliated with a broader Northeast mutual aid network) |
-| **Jurisdiction** | Boston, Massachusetts and surrounding areas |
+| **Jurisdiction** | Boston, Massachusetts and surrounding areas; Philadelphia campaign (September-October 2026) |
 | **First Appearance** | CM.1 |
 
 ## Overview
@@ -52,10 +52,10 @@ The group uses a white cargo van disguised as a carpet cleaning service and comm
 | Name | Codename | Role | Status |
 |------|----------|------|--------|
 | Faith Chun (alias Faith Song) | The Colonel | Leader, Commander | Active |
-| Clay | Claymore | Breacher | Active |
-| Unknown | Ghostwriter | Document Specialist | Active |
+| Clay | [Claymore](../characters/claymore.md) | Breacher | Active |
+| Unknown | [Ghostwriter](../characters/ghostwriter.md) | Document Specialist | Active |
 | Unknown | Red Scare | Overwatch, Lookout | Active |
-| Unknown | Lavender Girl | Technical Support, Medic | Active |
+| Unknown | [Lavender Girl](../characters/lavender-girl.md) | Technical Support, Medic | Active |
 
 ### Claymore - Power Details
 
@@ -116,6 +116,16 @@ During daylight hours, members contribute to a broader Northeast mutual aid netw
     **Grays Ferry raid.** Acting on a tip, the cell raided a Kingdom warehouse holding glowing powder, Mrs. Zygote's amphorae, and a "BULLFROG - SUMMARY - NTK" binder (Interlude CM.2). Mr. Tyrannosaur and a knife-wielding woman engaged them. The Colonel's power is shown: she draws from her satchel a weapon proportionate to the threat (a pistol, flares, and finally a .50 BMG anti-materiel rifle). Claymore now detonates saliva and her own feet for propulsion, and lost her sabre at the scene. Mr. Tyrannosaur de-transformed and warned they were now "on a list." Injuries: Red Scare (heart and breathing disrupted by touch), the Colonel (likely ribs/leg), Claymore (feet regrowing). The cell found a BugTag tracker on its van and needed a new safehouse.
 
     **Public statement.** The group's statement described the warehouse and the powder and named **Rex Rampage** as a full-time Kingdom enforcer (Ch. 292). By the Colonel's decision it did not name Bullfrog. The Colonel is described in CM.2 as a Korean woman, 4'10".
+
+    **The City Hall frame.** At the September 30 City Hall meeting the Colonel, Lavender Girl and Ghostwriter heckled Patriot from the Octavius Catto statue. When police kettled the crowd, Ghostwriter held his books over about twenty people and the Colonel held up a riot shield. A sniper in a building to the south fired at Dr. Tariq Khan and hit Miss Megalodon instead, and the shot was timed to look like the Shocks' doing. News stations circled the Colonel's hand going into her satchel, and the "Boston group" was sought for questioning. Miss Megalodon told Lavender Girl it "wasn't her," and the cell concluded it had been framed (Ch. 293-294, Interlude CM.3).
+
+    **Giving Dufay language.** From the dockworker who glowed gold, the creature filmed glowing gold, and the gold spray in Grays Ferry, the cell worked out that the Kingdom's Bullfrog creature takes powers and the Kingdom farms them back out. Ghostwriter offered to donate his reading power. Red Scare set three conditions: no lab as the price, no bait through a block, and if it turned dangerous the cell would stand between it and everyone else instead of calling the police. The Colonel added that its first words can't be an order, and the vote passed. After a Kensington run-in with a stung Rogue Wave courier and a Kingdom cleanup van, they lured the creature out of the Delaware at Port Richmond with clover pollen and gold spray. It stung Ghostwriter and woke literate (Interludes CM.3, PB.1). The cell lost its van at the river. Lavender Girl later found Sam at a Wawa with an offer of lab access; the cell knew her address (Ch. 295).
+
+    **Raid campaign.** In early October the cell hit a Kingdom warehouse in Hunting Park, a Rogue Wave stash house in Kensington, and a Kingdom body shop in Frankford, four targets in three days. Later came a burned Kingdom van and a stash house blown with fireworks after "a small army of very insistent books" evacuated the neighbors, with "WE SELL POISON TO CHILDREN" spray-painted on it. The media switched from "the Boston group" to "the Red Shocks" (Ch. 297).
+
+    **The frog lab.** Following coolers, the Colonel, Lavender Girl and Claymore arrived at the Kingdom's emptied Columbus Boulevard lab right after the Auditors, with Red Scare driving. The two groups agreed to leave the building standing and have the Shocks report it, and the Shocks took the roughly twenty Project Bullfrog notebooks for "a guy" who "can read good," promising copies. In the fight that followed, Claymore was unmasked as Sam's cousin **Abigail Silverman**, and Red Scare zip-tied the Kingdom crew outside (Ch. 299-301). Ghostwriter read the notebooks, and Claymore relayed the contents to the Auditors: Dufay was built, not born, from a bee-frog base, Mr. Nothing, and a "deathgirl" cell line, and the cell had kept back an egg (Ch. 303).
+
+    **Departure.** Kingdom and Rogue Wave fronts were hit the weekend of October 17-18, though nobody on the radio said "Red Shocks." The cell left Philadelphia on October 22, planning to distribute the Project Bullfrog information once safe from snipers ("Boston. Or maybe Chicago. Or Baltimore.") (Ch. 306-307).
 
 ## Trivia
 

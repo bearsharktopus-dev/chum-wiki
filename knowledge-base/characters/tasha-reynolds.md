@@ -20,7 +20,7 @@
 | **Occupation** | High School Student, Civilian Support Operative |
 | **Status** | Active |
 | **First Appearance** | Chapter 3 |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Chapter 306 |
 
 ## Background
 
@@ -203,6 +203,10 @@ Beneath her composed exterior, she privately struggles with self-harm, concealed
     Tasha keeps drones on the attack corridor ("If it's a pattern, patterns repeat") and maps the victims into a hunting corridor up the river wards. Her drone spots the creature near the Fishtown trestle and follows it until losing it at Castor. Hearing Derek's description of the stinger, she says, "You're describing a frog tongue." Her corkboard of the Stinger timeline grows to two boards with red yarn, with entries like "3/3 METHOD CHANGE" and "STEALING POWERS." On the Almond Street lead, she points out that Juniata is Tacony Titans turf.
 
     At the Frankford Creek recon Tasha runs comms from the van with Sandman. When Mr. Polygraph's commands come over the mics, she works out that they travel by ear ("Plug them, sing"). She identifies the pale dust at Dufay's rooftop den as bee pollen from a garden center and suggests the name "Mrs. Zygote" for the woman the crew calls "Z." She calls Dufay's nodules "inventory." Her 14-page timeline goes into the file handed to the DVD, and her new SIGHTINGS channel tracks Dufay across the river into New Jersey, including his crossing under the Ben Franklin Bridge during the Red Shocks' rally. She took apart four Mayfly drones for Maggie's rotor rig.
+
+    Tasha follows the City Hall meeting from the chat ("argus corps LEADERSHIP??") (Ch. 293) and asks whether Patriot knows Sam's age after his press conference (Ch. 296). As Lighthouse she runs scanner and comms for the Columbus Boulevard lab entry, warns of the arriving cars and the Kingdom's van, and calls both getaway cars clear (Ch. 299-300); she stays up until five listening to the police scanner afterward (Ch. 301).
+
+    With her Swarm drones down to three or four ("Maggie's belt ate the rest"), she watches the only road to Dufay's nest through PennDOT traffic cameras and spots Claymore walking in with a camera and a splinted leg: "She kind of looks like you?" Later she texts Sam, "she looks remarkably Small" (Ch. 302-303). She pulls Jordan's cameras onto her laptop to watch from bed (Ch. 304). At 2:16 PM on Thursday she calls Sam out of class when a fake road crew arrives at the bridge, and on Sam's word calls 911 a few minutes later, bringing the sirens that drive the Kingdom off (Ch. 304-305).
 
 ## Trivia
 

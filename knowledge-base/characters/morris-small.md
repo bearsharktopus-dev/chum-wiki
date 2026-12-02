@@ -193,6 +193,8 @@ Beneath the warmth, Morris carries significant moral weight. His regret over Dae
 
     On the day Abigail's Globe article runs and she goes quiet, he calls the Small house once, says one sentence to Ben, and hangs up; what he said is not revealed (Ch. 292).
 
+    Sam remembers Pop-Pop in Ventnor playing a Transformers tape and telling her that freedom is the right of all sentient beings - "anybody who's somebody, Sambina" - while she decides whether to help Dufay (Ch. 301). Later Abigail tells Sam she thinks "Moe's the problem, not Victor." She calls Pop-Pop a "neoliberal" who built the infrastructure Sam is fighting and is now "laundering his guilt through his teenage granddaughter" (Ch. 307).
+
 ## Trivia
 
 - Morris claims to have met Stan Lee and Steve Ditko, as well as Mr. Chakravarti (Mr. Genesis), whom he described as a true hero.

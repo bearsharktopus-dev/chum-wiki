@@ -20,7 +20,7 @@
 | **Occupation** | Student, Vigilante |
 | **Status** | Active |
 | **First Appearance** | Chapter 106 |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Chapter 306 |
 
 ## Background
 
@@ -183,6 +183,10 @@ Maggie has also shown a capacity for lethal intensity under extreme stress - the
     Maggie co-runs the mentorship group and works the Stinger case with the Auditors. When Derek describes the stinger folded back on a long tongue, she makes the connection to the December 2024 Philadelphia Zoo Reptile House theft, where she took three broken ribs and a punctured lung. Multiplex confirms that Mrs. Heartbeat walked out with the frogs, and asks Sam to tell O'Brien "the ribs were worth something after all." Maggie is also the one who notices that Dufay isn't stealing powers but "pirating them. everybody gets their stuff back and he keeps the copy."
 
     At the Frankford Creek recon she is posted with Bubble on the Bridesburg side of the water. During the fight with Mrs. Zygote's constructs she throws a rock across the creek with a repulsive push and caves one in. She goes still when the overheard audio mentions "X." Afterward Maggie debuts a new mobility rig: four rotors on a belt, salvaged from the Mayfly drones, plus wingsuit-style fabric under the arms. Her frictionless fields make the fans' thrust efficient, and the design draws on open-source models posted by other frictionless and float-powered people. She says she came down the Tacony-Palmyra with a tailwind and passed a truck. After the Red Shocks out Rex Rampage, she points out that the Auditors "were never trying to out them." When Sam heads to City Hall, Maggie is already outside, coming along.
+
+    Maggie sits through the Monday vigil with Sam ("That was so boring") and works the City Hall meeting from the subway headhouse roof in her rig. When Zara Khan's field lifts the headhouse glass she drops four feet; afterward she herds people toward the fountain gap, hauls Sam up after the shot ("PARTY OVER! EVERYONE GO HOME!") (Ch. 293), and, bloody-lipped, holds back angry injured bystanders: "Everybody's kid's fine" (Ch. 294). She receives the citywide juvenile-licensure review letter (Ch. 294) and answers Patriot's speech with "BRO YOU PUT A BOUNTY ON US" (Ch. 296).
+
+    At the Columbus Boulevard lab she picks and pounds the keypad door open ("Et voila") and wants to smash the beefrog tanks - "three broken ribs and a punctured lung... for those frogs" - until Sam and Lily stop her (Ch. 299-300). She asks why the Red Shocks copy the notebooks instead of having their reader read them (Ch. 301). She is at the dentist on the Thursday the Kingdom comes for Dufay, and mentions that her pregnant mother is "not aborting" (Ch. 304). She arrives at the hospital at 3:40 to find only a cop: "i'm so sorry i wasn't there" (Ch. 306).
 
 ## Trivia
 

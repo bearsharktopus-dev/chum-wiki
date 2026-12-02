@@ -19,7 +19,7 @@
 | **Occupation** | Student (informal); not currently employed on-page |
 | **Status** | Active |
 | **First Appearance** | Chapter 260 |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Interlude "???" (end of Book 19) |
 
 ## Background
 
@@ -102,6 +102,14 @@ Her stated philosophy, articulated to Sam on a cot in the community center's thi
     The cover broke at the finale. Aaron McKinley (Mr. Prometheus) abducted Fatima as bait to lure Sam to a Kensington trap house, not knowing what she was. Fatima had allowed the capture - she had concealed a switchblade and two extra arms the entire time, intending to extract herself cleanly - and when Aaron moved to kill her, she killed him instead, stabbing him in the abdomen and blowing her cover to do it. In the burning house she confronted Sam, revealed the job, and asked her outright whether she was Megalodon. Sam refused to answer, told Fatima she loved her regardless, and offered her open-ended sanctuary at the center (the third-floor cots, window left unlocked). Fatima declined, warned Sam that "your sentimentality is going to get you killed one day," and left through the window. Sam - resisting the compulsion to chase her - let her go.
 
     A between-arcs interlude confirms her employer: **Red Calf.** Fatima reports to Porcelain (Chezki Espinosa) alongside Gallows (Samuel Royce); her arc-long mission was a Red Calf intelligence operation to confirm whether Sam was Megalodon. She failed to confirm it (assessing Sam at only "30%" - the simultaneous "Superbeast" and "Megalodon" sightings created doubt) and recommended that Red Calf disengage from Philadelphia and pressure Sam out of public life through psychological warfare rather than kill her ("killing Samantha Small will make her a martyr"). Still unclear whether "Fatima al-Qadi" is her real name. The cots-room window at the community center remains unlocked. See [Kill Buddha](kill-buddha.md) for the operative-identity record.
+
+??? warning "Book 19: Front Towards Enemy"
+
+    **Role:** Supporting (interludes; not on page with Sam)
+
+    Operating as Kill Buddha, Fatima recruits for **[Hero Factory](../organizations/hero-factory.md)**, a Red Calf subsidiary that gives away a power-granting intravenous serum, **Beauregard**. In the interlude that closes the book's first half she pitches it to an English-accented recruit in an art museum, claiming a 30% chance of gaining powers and telling the recruit to dose twelve friends for a 99% chance (Interlude ???).
+
+    In the interlude that closes the book, she reports to her superior (Porcelain, per the post's tags) that the 30% figure came from "small sample size and improper testing"; after following up with every recipient personally she puts the real rate at ten to twelve percent, so a group of twelve has a twenty to twenty-five percent chance that nobody activates. He calls the recipients "vermin," says the project goes on as planned, and credits Hero Factory as her initiative. She tells him that Mrs. Dunham, whom he introduced to the Kingdom, will likely soon be a free agent, and recommends recruiting her; she also asks whether he has heard of the South Philly Stinger (Interlude ???).
 
 ## Trivia
 

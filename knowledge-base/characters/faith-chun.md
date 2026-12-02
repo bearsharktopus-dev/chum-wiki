@@ -13,13 +13,13 @@
 | **Gender** | Female |
 | **Ethnicity** | Korean (jokes that she is from North Korea, then "South") |
 | **Place of Birth** | Unknown |
-| **Residence** | Boston, MA; operating from a Passyunk safehouse in Philadelphia (Book 19) |
+| **Residence** | Boston, MA; operated from a Passyunk safehouse in Philadelphia until October 22, 2026 (Book 19) |
 | **Affiliation** | Boston Red Shocks (leader) |
 | **Former Affiliations** | None known |
 | **Occupation** | Mutual-aid organizer; volunteers at a shelter in Dorchester |
-| **Status** | Active (injured) |
+| **Status** | Active (injured; left Philadelphia) |
 | **First Appearance** | Interlude CM.1 |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Chapter 300 (mentioned Chapter 306) |
 
 ## Background
 
@@ -36,6 +36,7 @@ Unknown.
 ### Abilities
 
 - **Proportionate armament** - In her own words, she reaches into her satchel and draws "a weapon proportionate to whatever's threatening me." The weapons escalate with the threat, and "I have never found the bottom." Against a warehouse crew she produces a pistol and a foam grenade; against a forty-foot Tyrannosaurus she produces a boat flare gun, then a .50 BMG anti-materiel rifle.
+- **Containers and reach** - The power isn't limited to the satchel. She can reach into bins, dumpsters and garbage pails and pull out guns (airsoft, a paintball marker, a real rifle). Her "reach is about three blocks," and within it she can sense threats coming before anyone else does.
 - **Command** - Builds operational plans quickly (nine minutes for the Grays Ferry raid) and issues short, precise orders.
 - **Logistics** - Runs a distribution lot "like they've done it a hundred times, because they have, just not here," down to a whiteboard column counting strollers on porches.
 - **Situational awareness** - Checks the street both ways before choosing a direction, and looks at Sam "the way you look at something you already knew was going to be there."
@@ -53,11 +54,11 @@ Economical in everything - "No wasted motion, no unnecessary words." Claymore le
 
 | Character | Relationship | Notes |
 |-----------|-------------|-------|
-| Claymore | Recruit / subordinate | Recruited and trains her. |
+| [Claymore](claymore.md) | Recruit / subordinate | Recruited and trains her. |
 | Red Scare | Subordinate | Hand-to-hand and overwatch. |
-| Ghostwriter | Subordinate | Documents specialist; floats her to the van when she is injured. |
-| Lavender Girl | Subordinate | Technical support and medic. |
-| Samantha "Sam" Small | Acquaintance | Never asks Sam's name; Sam swaps an EMT shift to investigate her crew. |
+| [Ghostwriter](ghostwriter.md) | Subordinate | Documents specialist; floats her to the van when she is injured. |
+| [Lavender Girl](lavender-girl.md) | Subordinate | Technical support and medic. |
+| [Samantha "Sam" Small](samantha-small.md) | Acquaintance / uneasy ally | Never asks Sam's name; Sam swaps an EMT shift to investigate her crew. As Miss Megalodon, Sam tells her the City Hall sniper ([Mr. Weaponry](mr-weaponry.md)) wasn't her (Book 19). |
 | Mrs. Patterson | Contact | Meets her at the TCC front desk. |
 | Alex Kirby | Volunteer | Sam brings Alex to the Thursday run for service hours; Faith invites him back. |
 | Blake Matthews (Mr. Tyrannosaur / "Mr. T") | Enemy | Fought him in Grays Ferry; the Red Shocks then publicly named him as a Kingdom enforcer. |
@@ -81,6 +82,14 @@ Economical in everything - "No wasted motion, no unnecessary words." Claymore le
     In Interlude CM.2, a tip-line call leads the Red Shocks to a Kingdom warehouse in Grays Ferry. The Colonel walks in through the front in dress uniform - braid, epaulettes, red sash, domino mask - and is recognized as the rooftop lady. The team finds glowing powder, clay amphorae labeled for return to "Z," and a "BULLFROG" binder before Kingdom reinforcements arrive: Mr. Tyrannosaur, who calls her speech cool and transforms into a forty-foot T. rex, and a woman with knives. Her flare gun buys time; thrown into a dumpster, she draws an anti-materiel rifle and forces Mr. T to stand down. He warns that the Red Shocks are now "on a list."
 
     Injured and swearing in Korean, she finds a tracker on the van, orders a new safehouse, keeps "Bullfrog" out of the public statement, and has the powder, the Kingdom, and Rex Rampage written up for "the journo." The statement runs the next day (Chapter 292).
+
+    At the City Hall community meeting on September 30 she stands on the Octavius Catto statue base with a megaphone and calls Patriot "THE KINGDOM'S DOG FOR A YEAR AND A HALF." When the kettle breaks she is down off the statue holding a riot shield over a crowd. A sniper's round hits Miss Megalodon, and Sam's first thought is that it came from too high to be "a four-foot-eleven woman with a Walther." Bleeding on the stone, Sam sends her a message through the cell's medic: "Your Colonel. Wasn't her. Sniper." (Ch. 293-294).
+
+    The news freezes on her hand going into the satchel and circles it: "BOSTON GROUP SOUGHT FOR QUESTIONING IN CITY HALL SHOOTING." "They drew a circle on me." She wears a knee-to-thigh brace from a Delaware County hospital and uses a crutch. She reads the sniper as a plan: "And we're the ones in the coats." She chairs the vote on Ghostwriter's donation and adds that the creature's first words can't be an order. Under the El she pulls guns out of trash bins, and at the Port Richmond river she senses the Kingdom van coming back "with friends" and pulls a real rifle from a garbage pail. When she fires a warning shot, the newly literate Dufay croaks, leaps away, and points the cell to an escape route (Interlude CM.3, PB.1).
+
+    The cell's citywide raids on Kingdom and Rogue Wave sites follow (Ch. 297). At the Kingdom's Columbus Boulevard lab she walks with one hand on things and sits on a crate by the door. She agrees not to destroy the building and to have the Shocks call it in instead, because it can't come from "minors with suspended JLUMAs" and "We want the credit." When Sam tells her she saw the sniper, she answers "I know. But thank you." She senses the incoming Kingdom crew, produces a revolver, orders everyone out, and leaves Claymore behind with Sam (Ch. 300).
+
+    With the city too hot, she decides the cell has done what it can. The Red Shocks leave Philadelphia on October 22, planning to release the Project Bullfrog information once they are somewhere safe from snipers (Ch. 306).
 
 ## Trivia
 

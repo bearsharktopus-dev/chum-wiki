@@ -20,7 +20,7 @@
 | **Occupation** | PMC leader, high-lethality field operative specializing in assassination and sabotage |
 | **Status** | Active |
 | **First Appearance** | Chapter 48 (mentioned as "Porcelain?" in Liberty Belle's notebook); Interlude MR.4 (first on-screen appearance) |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Interlude "???" (end of Book 19; unnamed) |
 
 ## Background
 
@@ -144,6 +144,11 @@ He monitors his heart rate as a matter of habit - sixty-eight to seventy beats p
 
     By arc's end, fourteen of eighteen Red Calf Philadelphia operators are in custody, the Tacony and 58th-Kingsessing staging bases are destroyed, and Ford estimates two to three months of evidence processing to pursue federal charges. Gallows and three others are in the wind. Porcelain himself remains abroad. Ford characterizes Red Calf's federal protectors as a separate long-term problem: "elements outside of the FBI and NSRA, and occasional elements within, that would like to maintain a positive working relationship with them. I have no such compunctions."
 
+??? warning "Book 19: Front Towards Enemy"
+
+    **Role:** Minor (interlude; unnamed on page)
+
+    In the interlude that closes the book, an unnamed "sir" - Porcelain, per the post's tags - hears Kill Buddha's report that Hero Factory's Beauregard serum activates closer to ten or twelve percent of recipients than the advertised thirty. He is unmoved: an 80% chance is "practically guaranteed" to people who think $4.99 differs from $5.00. "None of these people are worth anything to me. They're vermin." Her job is to "prime the ground, test the compound, and return with results"; "The project goes on as planned." He praises Hero Factory as her initiative. She tells him that Mrs. Dunham - "the woman you introduced the Kingdom to" - is likely to become a free agent and should be brought in; he has not seen Dunham's work (Interlude ???).
 
 ## Trivia
 

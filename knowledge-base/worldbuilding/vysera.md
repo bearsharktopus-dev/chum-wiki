@@ -11,7 +11,7 @@
 | **Discovered/Established** | Working demonstration March 2025; federal contract signed about eleven weeks later |
 | **Key Figures** | [Derek Taylor](../characters/derek-taylor.md) (trial participant); Agent Sarah Jennings (NSRA handler) |
 | **Governing Body** | National Superhuman Response Agency (NSRA) |
-| **Vendor** | Calder Supply Group LLC (per Book 19 reporting) |
+| **Vendor** | Calder Supply Group LLC (per Book 19 reporting; a client of the Kingdom-linked Delaware Specimen & Supply) |
 | **First Appearance** | Book 14 (Derek's trial enrollment) |
 
 ## Overview
@@ -41,6 +41,10 @@ In Book 15, Congress discussed using Vysera to depower inmates so they could be 
 - [Power Laws](power-laws.md)
 - [Metahumans in Healthcare](metahumans-in-healthcare.md)
 - [Dynology](dynology.md)
+
+    **Lab findings (Part 2).** Snake Oil (Dr. Felix Ortega), who analyzed the nodule removed from Lily Chen, finds that "Vysera is built on Jump": his own catalyst (the "battery") is in it, which explains the fixed duration of 3 hours, 14 minutes and 15 seconds ("It's my clock"). He also finds a clean profile of an adult male's DNA. Off the record, Monkey Business tells Sam the source is a nullifier, and names Mr. Nothing (Ch. 297). The Bullfrog notebooks confirm that Dufay was built partly from Mr. Nothing's cells (Ch. 303), but no Kingdom character has stated that Vysera itself comes from him.
+
+    **The supply chain.** Jordan Westwood traces the Kingdom frog lab to **Delaware Specimen & Supply**, a "laboratory livestock and aquatic supply" storefront on Columbus Boulevard licensed in March 2024 (the same month Calder Supply Group was incorporated), whose clients include **Calder Supply Group** (Ch. 299). Derek Taylor warns that if the lab is exposed and the trial shut down, he goes back to being sedated in a cage every night. The Auditors find the lab already emptied; the Red Shocks report it so it becomes a crime scene, but the Kingdom clears the building while fighting off police (Ch. 300-301).
 
 ## Trivia
 

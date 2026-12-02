@@ -20,7 +20,7 @@
 | **Occupation** | Chemist, Drug Manufacturer, Scientist |
 | **Status** | Active |
 | **First Appearance** | Chapter 158 (NBC10 broadcast) |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Chapter 297 |
 
 ## Background
 
@@ -145,6 +145,13 @@ He hates everyone equally and does not play favorites, though he shows a capacit
 
     Rogue Wave's operations continue in the background as Kingdom intercepts Rogue Wave shipments and taints Jump with stimulants before releasing it back to the streets. Argus Corps hits Rogue Wave distribution points for PR purposes. Snake Oil is not directly featured.
 
+??? warning "Book 19: Front Towards Enemy"
+
+    **Role:** Supporting
+
+    Felix approaches Sam at the Tacony Community Center in a canvas jacket and driving gloves slit across the backs, invoking a mutual friend from "the gym" and introducing himself as Snake Oil ("call me Dr. Ortega"). Dr. Demonic had told him one of Sam's people came in with a souvenir from the Stinger. Reading Abigail Silverman's article, he noticed that a Vysera dose lasts three hours - and that Jump lasts "three hours and fourteen minutes and fifteen seconds." He suspects his formula was stolen and wants a few grams of Lily Chen's nodule, writing his number on a coffee cup. He also passes on that his employer "still talks about" Rachel Small (Ch. 295).
+
+    He attends the extraction in Dr. Demonic's empty fight-club basement with a cooler of tubes and takes the whole nodule, promising to report what is in it but not whose DNA it is (Ch. 296). His results reach Sam by flip phone through Monkey Business. His power breaks down and absorbs powers and sequesters them as two compounds - "the perfume" (essence) and "the battery" (catalyst) - and four methods confirm that **Vysera is built on Jump**: his catalyst is in it, which is why it runs on his clock. The sample also holds a second person's DNA, an adult male. The maker "isn't a chemist," he says, and is using Jump "like a jumper cable." He thanks Lily for the neat stitches (Ch. 297).
 
 ## Trivia
 

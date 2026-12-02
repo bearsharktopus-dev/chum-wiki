@@ -115,6 +115,12 @@ Notable arc-level operations include the NSRA/Chernobyl investigation (Arc 4), J
 
     **Equipment.** Amelia finished a full-coverage Megalodon suit; Maggie debuted a four-rotor belt rig salvaged from the old Mayfly drones (Ch. 292). The team watched the Boston Red Shocks out Rex Rampage publicly - something the Auditors had avoided for two years. Part 1 ends with Sam and Maggie heading to watch a City Hall gathering.
 
+    **City Hall and the licensure review.** Sam is shot at the City Hall meeting where Patriot relaunches Argus Corps, taking a sniper round meant for Dr. Tariq Khan (Ch. 293). The next morning every licensed juvenile in the city, Sam and Maggie included, receives a notice of administrative review of their license; Lily, at 22, does not (Ch. 294).
+
+    **Finding the lab.** Lily has the Stinger's nodule removed and tested by Rogue Wave's Snake Oil, whose results tie Vysera to Jump (Ch. 296-297). Sam makes contact with [Dufay](../characters/dufay.md), trades him a promise for a Kingdom map, and works out a mile of Columbus Boulevard; Jordan finds Delaware Specimen & Supply in public records and Derek confirms the scent (Ch. 297-299). The team enters the emptied Kingdom frog lab after midnight on October 12 and finds the Boston Red Shocks arriving behind them. They agree to let the Red Shocks report it, take no credit, and receive copies of the notebooks; the Kingdom's sniper from City Hall, [Mr. Weaponry](../characters/mr-weaponry.md), fights Sam and Claymore at the door while the others get the cars clear (Ch. 299-300).
+
+    **Dufay's rescue.** Jordan's contacts arrange a place for Dufay at Aurora Springs (Ch. 302-303). The team watches his nest through Jordan's cameras, and when the Kingdom arrives disguised as a road crew on October 15, Sam, Lily, and Amelia fight them off with Tasha calling in emergency services; Dufay takes a captive bolt meant for Sam and goes to a vet, then the Philadelphia Zoo, then Colorado (Ch. 304-306). Sam ends the book testifying at Zara Khan's licensure hearing and serving Saturday detention (Ch. 308).
+
 ## Trivia
 
 - The team name was coined by Jordan, reflecting the investigative focus and mission to hold powerful institutions accountable.

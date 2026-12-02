@@ -20,7 +20,7 @@
 | **Occupation** | Criminal scientist, drug developer, Kingdom of Keys operative |
 | **Status** | Active |
 | **First Appearance** | Chapter 25 |
-| **Last Appearance** | Interlude LTN.3 |
+| **Last Appearance** | Interlude LTN.4 |
 
 ## Background
 
@@ -38,7 +38,7 @@ No official PERKS assessment on file.
 
 - **Chimeric Fusion ("Xenografting")** - Combines two animals into a single stable, sterile hybrid organism in a modular, "lego style" fashion. Precision scales directly with her anatomical knowledge of each species - the more she understands, the finer her control over which traits are selected, combined, or omitted.
 - **Consciousness Merging** - Two living animals produce a gestalt consciousness; if one source is dead, the living animal's consciousness assumes sole ownership. Trinh-Norwood prefers one dead and one living specimen, finding true gestalt consciousness philosophically uncomfortable.
-- **Chimera Stability** - Creations are biologically stable and viable long-term, functioning as coherent organisms. They are sterile and cannot reproduce.
+- **Chimera Stability** - Creations are biologically stable and viable long-term, functioning as coherent organisms. They are sterile and cannot reproduce; in Interlude LTN.4 she says the sterility is part of the power itself ("Everything I make ends with the animal I made").
 
 ### Limitations
 
@@ -152,9 +152,13 @@ Her most notable trait is a frequent failure to register social cues related to 
 
 ??? warning "Book 19: Front Towards Enemy"
 
-    **Role:** Major (Interlude LTN.3 POV)
+    **Role:** Major (Interludes LTN.3 and LTN.4 POV)
 
     Narrates Interlude LTN.3. Tends 140 "beefrogs" across four vivaria - plum-sized, humming, bee-banded frog hybrids that serve as bioreactors. Her beefrog pipeline produces Hypeman, Vysera, "the melittin analog," and two products in FDA trials under a shell company's name; she finished the melittin painkiller (in phase two) and doesn't need her name on it. Cohort D, eleven weeks old, was raised from [Effie Dunham](effie-dunham.md)'s clone eggs as insurance against losing the breeding line, since there is "no second Philadelphia Zoo." Receives the glowing mass retrieved from the Tulip lot. In a flashback to a June presentation in Manhattan, she and Effie (Mrs. Zygote) pitch Project Bullfrog to the Kingdom leadership: [Dufay](dufay.md), an artificial organism built from Mr. Nothing and Deathgirl cell lines plus beefrog tissue. Lena corrects Mr. Keys's "containment protocol" to "handling protocol" - "he's an animal." On the eleven o'clock leadership call she confirms Dufay's commercial value, and Mr. Antithesis decides "We'll let it run." Privately admits Effie is her only real peer and more pleasant to work with than not, while finding her enthusiasm unsettling. Dufay's behavioral scaffolding includes donor engrams from 11-12 people, Lena among them (twenty minutes in a chair with a psionic and a technopath from Seattle). Her own rule is never to merge two living animals, only one dead and one living, because "the arithmetic is clean" - which leaves her unable to answer how many people Dufay is.
+
+    **Interlude LTN.4.** At 2 AM on October 6, Effie (always "Euphemia" to Lena) summons her to the Columbus Boulevard lab, a former lighting showroom, to see what has become of the Tulip Street mass: after being warmed from Lena's prescribed 4 degrees to 37, it has collapsed around a thumb-length, green-glowing larval form. Effie calls it a tadpole and reveals she engineered Dufay to reproduce. Lena objects that Dufay is partly her hybrid and her hybrids are sterile as part of her power; Effie answers that they "just needed the seeds" from Lena and used her own power to get past it. Lena calls it "somewhere we're not supposed to go," and Effie grabs her arms: "There is no God. I've checked." Shown Effie's map of seven hot spots, Lena recognizes the Tacony Community Center as Bloodhound's turf and warns that the Kingdom has spent two years agreeing not to touch that vigilante. She considers walking out and writing a memo, but stays for the husbandry answers she wants for Scylla, and commits to the October 9 collection: "The ninth. What do you need me to bring?"
+
+    The Red Shocks' reading of the Bullfrog notebooks (303) credits Dufay's bee-frog base to a donor coded "X," whom Sam identifies as Mrs. Xenograft. In the interlude "???" (slug 4023), Effie tells Mr. Antithesis that "Lena insisted" on the briefcase of biological weapons she hands over, and asks for a week to set Lena up before leaving; Lena has told her she is "the best lab assistant she's ever had."
 
 ## Trivia
 

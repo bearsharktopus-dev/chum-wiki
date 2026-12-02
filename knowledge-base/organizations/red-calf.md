@@ -61,6 +61,10 @@ Former military and intelligence professionals:
 - **Head of Recruitment:** Kasim Jafari - Draws talent from failed states, criminal networks, and disbanded militaries
 - **Quartermaster-General:** Anders Falk - Former Norwegian grey-market arms dealer; procures experimental equipment tailored to superhuman abilities
 
+### Subsidiaries
+
+- **[Hero Factory](hero-factory.md)** - a subsidiary that distributes the free power-granting serum Beauregard, introduced in Book 19. It reports up to Porcelain.
+
 ### De Facto Leadership
 
 Chezki Espinosa (Porcelain) is the true leader. As of September 2024, intelligence agencies had not confirmed his command authority, noting only that he appeared to report to senior leadership. In reality, he has aligned Red Calf's highest echelons with his personal ideology.
@@ -169,6 +173,12 @@ The operation was deliberately timed to coincide with nationwide protests, the B
     Following Sam Small naming the organization at the end of Book 17, the federal and DVD apparatus moves on Red Calf's infrastructure. In the book's opening interlude (JR.1), a combined FBI/DVD/NSRA strike team raids a Red Calf garrison beneath a rowhome at 58th and Kingsessing in West Philadelphia - revealed to be a full sleeping garrison: eight cots, a weapons cache, a wipe protocol, a powered server (its cache drive recovered as intelligence), and three branch tunnels, one running under a public park. Fourteen operators are captured and four escape. The raid showcases Red Calf's scale and discipline - unbothered operators, professional tradecraft, a garrison that "people were sleeping in" - while leaving loose ends in the four escapees and an unrecovered north tunnel.
 
     A between-arcs interlude reveals that the masked operative **Kill Buddha was a Red Calf agent - the same person as Fatima al-Qadi**, Sam Small's girlfriend across the arc. Her assignment was a Red Calf intelligence operation to confirm whether Sam is Megalodon; debriefed by Porcelain (Chezki Espinosa) alongside Gallows (Samuel Royce), she reports that she could not confirm it (assessing Sam at "30%") and recommends that Red Calf **disengage from Philadelphia entirely** ("the city is too tightly wound... you can't pull a thread without pulling twenty more"), and that - rather than assassinate Sam, which "makes a martyr" (a conclusion she notes Maya Richardson reached before stepping down) - the organization pressure her out of public life through psychological warfare.
+
+??? warning "Book 19: Front Towards Enemy"
+
+    **Hero Factory.** In the interlude closing the first half of the book, Kill Buddha recruits for **[Hero Factory](hero-factory.md)**, "a subsidiary of Red Calf Security Solutions... in the business of world peace," handing out a free intravenous serum called **Beauregard** with a claimed 30% chance of granting the potential for powers and a pitch to dose twelve friends (Interlude ???). In the interlude closing the book, Fatima tells her superior (Porcelain, per the post's tags) that the real rate is closer to ten or twelve percent; he calls the recipients "vermin" and orders the project to continue as planned, crediting Hero Factory as her initiative (Interlude ???).
+
+    **Effie Dunham.** The same interlude states that Porcelain introduced Dr. Euphemia Dunham (Mrs. Zygote) to the Kingdom of Keys. With Dunham about to leave the Kingdom, Fatima recommends that Red Calf bring her in (Interlude ???).
 
 ## Trivia
 

@@ -19,7 +19,7 @@
 | **Occupation** | Lawyer |
 | **Status** | Active |
 | **First Appearance** | Chapter 15 |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Chapter 297 |
 
 ## Background
 
@@ -124,6 +124,10 @@ Clara's protectiveness is procedural rather than warm, though she can be both. S
     She reports that the EMS intake flag caught zero stings, since victims come from gatherings "attended by the sort of people who don't call hospitals," and walks Sam through documenting her own injuries. At the Friday handover (291) she cross-examines the Auditors' evidence and calls it "the best-assembled intelligence file I have seen from any source, on any supervillain matter, in six years" - then declines to log it, on her own authority, so the congressional committee cannot subpoena the Auditors' names. She advises Davis to testify only to what can be proven.
 
     After Davis refuses to name his source at the hearing, Amelia notes that he is protecting Clara. Clara answers Sam's call from a busy room: don't answer unknown numbers, say nothing if anyone comes to the house, and call her - "We're a little busy right now, sweetheart."
+
+    The morning after Sam is shot at City Hall, Clara calls with a rule: no writing, no signing, no statements until they talk in person. She is annoyed that Patricia Gilly reached Sam first: "I believe you. That doesn't make it useful this week" (Ch. 294). At DVD headquarters she frames Lily's nodule extraction as Sam being "a seventeen-year-old who went with a friend to a medical appointment," tells Sam to call her first when results come - "Not your team. Not your parents. Not anyone who writes for a newspaper" - and shows her a blank legal pad (Ch. 296).
+
+    When Sam calls with Felix Ortega's findings and Monkey Business's name, Clara calls it "worse than not evidence": a lab result from a narcotics manufacturer with no chain of custody, plus a name from a crime boss given to a minor. She has no CODIS access and adds that if it is who he says, "I don't think you'd find him in CODIS anyway." She tells Sam to sit on it, and Sam says no one else has contacted her, which is not true (Ch. 297).
 
 ## Trivia
 

@@ -19,7 +19,7 @@
 | **Occupation** | Operative / interrogator (self-described); underground fight-club competitor |
 | **Status** | Active (whereabouts unknown) |
 | **First Appearance** | Referenced Chapter 261; on-page Chapter 266 |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Interlude "???" (end of Book 19) |
 
 ## Background
 
@@ -85,6 +85,14 @@ The one consistent exception to their flat affect is a dry, condescending streak
 
     For the identity behind the mask, and the resolution of Kill Buddha's operation, see the spoiler section below.
 
+??? warning "Book 19: Front Towards Enemy"
+
+    **Role:** Supporting (interludes)
+
+    In an unattributed interlude closing the first half of the book, Kill Buddha meets an English-accented recruit in front of a shark sculpture in an art museum ("It's dramatic"). She says she is Palestinian - "I'm not from anywhere" - and pitches **[Hero Factory](../organizations/hero-factory.md)**, "a subsidiary of Red Calf Security Solutions... in the business of world peace." The product is a free intravenous injection the lab calls **Beauregard**: miss the vein and "it probably blows your arm off." She claims it raises a person's chance of having powers from one in seven thousand to "a solid 30%," so that dosing yourself and twelve friends is a 99% chance. Unlike Fly, which wears off with a half-life of four to five years because it is "someone else's, taking temporary nest," Beauregard is "Organic, farm-raised mad science." Asked about the catch: "What sort of Hero Factory would we be if we charged you for it" (Interlude ???).
+
+    A second interlude at the end of the book follows Hero Factory's leadership; see the identity section below.
+
 ??? warning "Identity (Book 18: Fire at Will spoiler)"
 
     **Kill Buddha is [Fatima al-Qadi](fatima-al-qadi.md)** - the seventeen-year-old "regenerator" who had spent Books 17-18 embedded in the community around the Tacony Community Center and, over the same summer, in a romantic relationship with Sam Small.
@@ -94,6 +102,8 @@ The one consistent exception to their flat affect is a dry, condescending streak
     The operation was exposed during the finale: Aaron McKinley (Mr. Prometheus) took Fatima hostage as bait for Sam, not knowing what she was. When Aaron decided to kill her, Fatima - who had let herself be captured and had concealed a switchblade and two extra arms the whole time - killed him with a stab to the abdomen, blowing her cover to do it. She confronted Sam, asked her outright whether she was Megalodon (Sam refused to answer), declined Sam's offer of sanctuary, and left through a window, vanishing the way Kill Buddha always did.
 
     A between-arcs interlude confirms her employer: **Red Calf.** Fatima/Kill Buddha is a Red Calf operative who reports to Porcelain (Chezki Espinosa) alongside Gallows (Samuel Royce); the arc-long operation was Red Calf intelligence-gathering to confirm Megalodon's identity. She ultimately assessed Sam at only "30%" (the simultaneous "Superbeast" and "Megalodon" sightings created doubt), and recommended Red Calf disengage from Philadelphia and pursue psychological warfare against Sam rather than assassination, since killing her "makes a martyr." Still open: whether "Fatima al-Qadi" is a real name. See [Fatima al-Qadi](fatima-al-qadi.md) for the civilian-identity record.
+
+    In the interlude that closes Book 19, Fatima reports to an unnamed superior (Porcelain, per the post's tags) that Beauregard's activation rate was overstated: the 30% figure was "an error of small sample size and improper testing," and after following up with every recipient herself she puts it at ten, maybe twelve percent - meaning a group of twelve has roughly a twenty to twenty-five percent chance that nobody activates. He dismisses the difference ("They're vermin") and tells her to "prime the ground, test the compound, and return with results," praising "your 'Hero Factory'" as her initiative. She tells him that Mrs. Dunham, "the woman you introduced the Kingdom to," will likely soon be a free agent and recommends bringing her in.
 
 ## Trivia
 

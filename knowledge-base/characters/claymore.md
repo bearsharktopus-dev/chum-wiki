@@ -18,9 +18,9 @@
 | **Affiliation** | Boston Red Shocks |
 | **Former Affiliations** | N/A |
 | **Occupation** | Breaching specialist (Red Shocks); journalist |
-| **Status** | Active |
+| **Status** | Active (left Philadelphia with the Red Shocks, Book 19) |
 | **First Appearance** | CM.1 (Intermission 15.5: This Side Up) |
-| **Last Appearance** | CM.2 |
+| **Last Appearance** | Chapter 307 |
 
 ## Background
 
@@ -65,9 +65,9 @@ Claymore is analytical, self-aware, and haunted by her activation event. She use
 | Character | Relationship | Notes |
 |-----------|-------------|-------|
 | [The Colonel](faith-chun.md) (Faith Chun) | Leader / Mentor | Recruited Claymore from the abandoned shipping facility. Communicates in economical silences and sparse acknowledgments; Claymore learned more from her silences than from hours of Ghostwriter's monologues. |
-| Ghostwriter | Teammate | Wears archival gloves, uses books as part of his power set, and can absorb information from documents by eating them. Provided intellectual context and emotional check-ins for Claymore. Estimated her explosive density and encouraged her to experiment with hair as a detonation medium. |
+| [Ghostwriter](ghostwriter.md) | Teammate | Wears archival gloves, uses books as part of his power set, and can absorb information from documents by eating them. Provided intellectual context and emotional check-ins for Claymore. Estimated her explosive density and encouraged her to experiment with hair as a detonation medium. |
 | Red Scare | Teammate | Lean, wiry build with a liquid movement quality. Teaches self-defense at a community center in Jamaica Plain. Coached Claymore on psychological adjustment to constant threat awareness, assuring her the mental calculations would get "quieter." |
-| Lavender Girl | Teammate | Plant-growth abilities; serves as technical support and emotional warmth. Grows vegetables for mutual aid networks and made protein bars for Claymore's caloric needs. Reminded Claymore that using her power was "spending, not sacrificing." |
+| [Lavender Girl](lavender-girl.md) | Teammate | Plant-growth abilities; serves as technical support and emotional warmth. Grows vegetables for mutual aid networks and made protein bars for Claymore's caloric needs. Reminded Claymore that using her power was "spending, not sacrificing." |
 
 ## Arc Appearances
 
@@ -79,7 +79,7 @@ Claymore is analytical, self-aware, and haunted by her activation event. She use
 
 ??? warning "Book 19: Front Towards Enemy"
 
-    **Role:** POV (Interlude CM.2)
+    **Role:** POV (Interludes CM.2, CM.3); Supporting
 
     Claymore narrates Interlude CM.2, set around September 26, 2026, as the Boston Red Shocks campaign in Philadelphia. Acting on a tip-line call about a warehouse where a man bought hoagies with glowing hands, [the Colonel](faith-chun.md) builds a raid plan in nine minutes: Lavender Girl on the camera and alarm, Claymore on the door, Red Scare on anything with hands, Ghostwriter to the back office for documents, and the Colonel walking in the front in dress uniform. Claymore's control has grown - she cracks a padlock by spitting on it and flicking a pebble, and she fights with a fencing sabre with the button ground off.
 
@@ -87,9 +87,19 @@ Claymore is analytical, self-aware, and haunted by her activation event. She use
 
     Claymore ends the night in a wheelchair while her feet regrow ("Feet take hours"). Her sword is lost in Grays Ferry, carrying the knife woman's and Rex Rampage's blood. The Colonel decides the team will write up the glowing powder, the Kingdom, and Rampage for the press without naming Project Bullfrog.
 
+    Claymore narrates Interlude CM.3 (October 1). Her feet finished growing back about two days earlier, pink "like a newborn mouse." The news has the Colonel circled on a loop as the Boston group sought for questioning in the City Hall shooting. Claymore puts the Bullfrog pieces together: the dockworker who glowed gold, the creature filmed glowing the same gold, and the gold in the Grays Ferry spray cans. "It takes powers... and then the Kingdom takes it back out of him and puts it in a can." She votes aye on Ghostwriter donating his power to it. Under the El in Kensington, her hair balls pop like cap guns, her shed fingernails go off like small charges, and a mouthful of spit adds fragmentation, all to drive off a Kingdom cleanup van. At the Port Richmond riverbank she watches the creature climb out of the Delaware toward Ghostwriter.
+
+    At the Kingdom's Columbus Boulevard lab she is the helmeted Shock with a canvas bag of explosives. She offers to blow the building, backs off because the heat lamps keep the frogs alive, and wants the credit for calling it in (Ch. 300). When the City Hall sniper ([Mr. Weaponry](mr-weaponry.md)) walks in, the Colonel orders "Clay. With her," and Claymore stays with Sam. She takes a baton to the shin and keeps standing. A detached hand stuck to Sam's elbow splits "like a diced banana" into segments that go off like firecrackers in his face. His one real punch knocks her helmet off: short brown hair, a black domino mask, and the face of **Abby - Abigail Silverman**, Sam's cousin. The sniper looks at her face for a long second, then stands down. Already regrowing the arm, she tells Sam, "It's Claymore... You can yell at me at Thanksgiving" (Ch. 300).
+
+    Under a Delaware pier, Sam splints her broken shin with a pallet slat and her own belt. Claymore could drop the leg and grow a new one "in a day or so, faster for more meat," but the old one would be about seven pounds of plastic explosive lying around. Sam's blood sense finds many old rib fractures. Claymore admits she wasn't at the edge of the Boston Common kettle, as she told the family, but in the middle of it. Her ribs broke, she couldn't breathe, and she activated: "Kaboom. No heat, just light and pressure. Took an arm with me, and all of my hair." She had been angry since Tashlich about Sam being Bloodhound, "and then I went and did the exact same thing." At 4 AM she calls her mother from a burner: "I'm safe, I love you, don't call this number" (Ch. 301).
+
+    Sam's voicemails had given her the nest's location. The next afternoon she shows up at the Tacony-Palmyra Bridge with one arm, a splint, and a long-lens camera, wanting in-focus pictures of "a frog man who lives under the Tacony-Palmyra and trades with the Kingdom of Keys." She calls Dufay "a war criminal" and "Inventory," and uses Zara's upcoming hearing against Sam. When Dufay appears wrapped in a blanket, every shot comes out "a bag of laundry." Sam threatens to tell Aunt Rebecca about the arm, the ribs, and the Common, and Claymore threatens to tell Sam's mother. They settle on a deadline of midnight Wednesday (Ch. 302). By phone she relays what Ghostwriter got from the Project Bullfrog notebooks to the Auditors, introduced as "Claymore. From the, uh. Red Shocks." Tasha privately decides she looks "remarkably Small" (Ch. 303). At 12:14 AM Thursday she texts: "Its after midnight. Im keeping my word. Im not coming back to the bridge. -A" (Ch. 304).
+
+    The night before the Shocks leave Philadelphia she calls Sam ("You always get it in the side. It's your thing") and gives her a chance to say goodbye on a Disston Street roof at 5:30 AM. She is there with her left arm fully regrown (Ch. 306). Sam says, "It's time to stand down. I'm taking you home." They agree to a no-powers fight: if Sam wins, Abby eats breakfast at Rachel's table and calls her mother. Abby punches "like a fencer" at first, then mirrors Sam's stance and footwork and works her bad left side until the gunshot wound reopens. She lands a "push" punch through Sam's clench and leaves an explosive fingernail in Sam's mouth. She argues that Pop-Pop Moe, not Grandpa Victor, is the problem, and that Mr. Genesis is the best superhero in the world. Asked about her brother Jake, she says, "My life ended in a police kettle, Sammy... Jake can wait." Sam calls Aunt Rebecca on speaker, and Abby stays silent. "I'm a revolutionary. Revolutionaries can't make time for mommy and daddy until the war is over." She leaves under cover of popping nails and hair: "We'll be in touch... Promise!" (Ch. 307).
+
 ## Trivia
 
-- Claymore's interlude code is "CM," with CM.1 being her sole narrated chapter.
+- Claymore's interlude code is "CM" (CM.1-CM.3).
 - The Boston Commons explosion was reported in the main story as a "suspected terrorist attack" during the September 9, 2025 protests, referenced in connection with the Daedalus prison break and state senate hearings. Reports noted "no conventional bomb was used" and evidence pointed to an activation incident.
 - The name "Claymore" references the Claymore directional mine. The shortened "Clay" is used by teammates casually, while "Claymore" is reserved for operational contexts.
 - She wore a "slitted cloth" tied around her face as a mask during her solo training period before joining the Red Shocks.

@@ -21,7 +21,7 @@
 | **Occupation** | Independent Vigilante, Private Investigator |
 | **Status** | Active |
 | **First Appearance** | Chapter 66 |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Chapter 299 |
 
 ## Background
 
@@ -175,6 +175,8 @@ Beneath the abrasive exterior, Derek demonstrates genuine loyalty and self-sacri
     In Interlude DT.4 he follows the trail to a nest in a collapsed warehouse near Graffiti Pier: a child's rocket sleeping bag, a food hoard, snapped padlocks. The creature comes home while he is still inside. It is about seven feet tall and cloaked, with a needle-tipped tongue, and it makes a threat display. Derek backs out without drawing, recognizing his own Fenrir instincts in it, and crosses Elias Franklin off the suspect list "with my eyes." The interlude fills in his past closeness with Elias, who is now with Rogue Wave. When Derek comes back for photos, the nest has been packed and wire-brushed: "Somebody tidied up." His detail that the stinger sits on a long folded tongue leads the Auditors to the Philadelphia Zoo frog theft.
 
     Derek realizes that once his nightly dose wears off, he is a "porch light" for a power-hunting animal. His rented room is inside the danger zone and he refuses to move: "I don't do monsters. I do guys." He goes after the support crew instead, finding doorbell footage of the unmarked box truck that collected the glowing mass ("Your monster's got a support department") and passing on the Almond Street frost lead. At the Frankford Creek recon he works forward with Sam, wearing a gauntlet built from her old Bloodhound gear, and smells the Kingdom crew before anyone sees it. Mr. Polygraph's commands freeze him and then make him vomit. He is shot, and the vest stops the bullet, but he injures his ribs. The next morning he sweeps the bleached creek site. After Davis's testimony, he points out that he has been injecting Vysera for almost a year and asks someone to tell him what it is.
+
+    Lily's decision to let Snake Oil test her nodule could expose "what's in Derek's medicine... Including Derek" (Ch. 295), and Felix Ortega's lab work later finds that Vysera is built on Jump (Ch. 297). When Sam asks Derek to smell out the Stinger's suppliers, he calls her "Smalls" and lays out the cost first: Vysera is fourteen shots a week, without it he is sedated in a cage in his apartment every night, and if the lab is exposed and the trial shut down he goes back in the cage. "I'll do it. I'm just asking if you're good carrying that." At a QuikStop on Columbus Boulevard he picks up Dufay's scent - pond bottom, candle store, pool chemical - rules out a refrigerated courier, and confirms the same smell, plus ozone, at Delaware Specimen & Supply (Ch. 299).
 
 ## Trivia
 

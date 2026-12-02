@@ -219,6 +219,12 @@ Rachel carries deep trauma from her childhood with Victor Blanc. Her fear that S
 
     She cooks for nine at the Wednesday dinners Abigail now attends, keeps the phones-in-the-basket rule at Yom Kippur sundown (Ch. 287-288), and shuts down Ben's "lefty villains" commentary on the Red Shocks at Shabbat dinner (Ch. 291). On hearing day, as relatives call about Abigail, she is mid-call when Sam leaves for City Hall, telling her she is going to "the center" (Ch. 292).
 
+    After Sam is shot at City Hall, Rachel reaches her at Jefferson by 8:10 PM, invoking the dynology registry as "Megalodon's mother." She scolds Jordan by phone over the group chat and delivers a history speech about the mothers of great men that she and Ben had planned back in April ("She took Marx"). She arranges for Patricia Gilly to represent the Khans (Ch. 294). At home she runs a Saturday video call for the mentorship program's parents, posting the lawyer's number nine times, with Aunt Rebecca on the cordless asking whether she has a second email for Abby (Ch. 295). She tells Sam "You're not going" to Patriot's ceremony, requires a text every hour, and after hearing about Sam's roof trips says "Sam. Just stop." (Ch. 296-299). She also lets Sam's 3:40 AM return and "I was at Lily's" go (Ch. 301).
+
+    She starts sending Sam the sunset time every day. When Sam comes home after dark she stays quiet, "which is worse": "You're seventeen. I can't make you be home" (Ch. 304). At the hospital after the bridge fight she finds the hidden rib and femur fractures. Sam then tells her parents everything about Dufay. Rachel starts to ground her, then asks one favor instead of a rule: "Tell me where you are." "Now I know how Camilla must've felt." She tells Sam "I don't believe you" when Sam says there is nothing else (Ch. 305). She laughs until she can't breathe at the word "detention" (Ch. 306).
+
+    On the morning of Zara's hearing, Rebecca tells her Sam "butt dialed" her at quarter to six. Rachel asks Sam only "Is she _alive_?" and, told yes, types on her phone. Later Rebecca calls her at the hearing ("Mmhmm. Abigail?"), and Rachel steps around the corner to take it (Ch. 308).
+
 ## Trivia
 
 - She microwaves water for tea as her typical method, but unusually used a kettle when Liberty Belle visited - the first time Sam can remember her using it.

@@ -118,12 +118,17 @@ The ability to grant superhuman capabilities to any individual presents unpreced
 - **Metahuman Substance Control Act** - February 2025 federal legislation expanding enforcement authority.
 - **Anomalous Compound Alpha-Delta** - Core compound serving as the primary enforcement identification marker.
 - **Meritron Laboratories** - Developed the saliva-based Jump metabolite detection test.
+- **Beauregard** - A free intravenous power-granting serum distributed by [Hero Factory](../organizations/hero-factory.md), pitched as a permanent alternative to Fly (see Book 19 below).
 
 ??? warning "Book 19: Front Towards Enemy"
 
     **Mrs. Xenograft's notes (Interlude LTN.3).** Xenograft's beefrog pipeline produces Hypeman and Vysera, so the Kingdom's power-enhancer and the federal suppressant share a source. Mrs. Zygote's Project Bullfrog presentation posed open questions: why Vysera runs on a fixed three-hour clock, why Fly cannot be split, and why two doses of Fly (or Fly plus Hypeman) reliably kill. Xenograft records no dose-response curve - "a threshold and a cliff" - with the rare survivors usually having regeneration and later developing aggressive cancers; Jump plus Fly and Jump plus Hypeman are survivable. Zygote's view is that "you need another microscope breaker" to replicate a supergenius's work. The Kingdom is considering culturing power-carrying tissue from [Dufay](../characters/dufay.md) into cell lines - generic Jump grown in freezers instead of extracted from people.
 
     **Street and field notes.** Rush Order and Dead Drop run Jump routes of pill envelopes to street dealers (Interlude DC.4). The Auditors theorize that Mr. Preclude's new command power came from Fly, obtained the way the Kingdom obtained Fly for Aaron McKinley (Ch. 290). See also [Vysera](vysera.md).
+
+    **Jump's clock (Ch. 295-297).** Snake Oil (Felix Ortega) states that a dose of Jump lasts exactly "three hours and fourteen minutes and fifteen seconds" - "It's my clock." His power breaks down and absorbs powers and sequesters them as two compounds, "the perfume" (essence) and "the battery" (catalyst). Testing the Stinger's nodule, he finds that **Vysera is built on Jump**: his catalyst is in it, which explains Vysera's three-hour duration, alongside an adult male's DNA. Its maker "isn't a chemist" and uses Jump "like a jumper cable. To turn something else on."
+
+    **Beauregard vs. Fly (Interludes ???).** Kill Buddha pitches Hero Factory's **Beauregard** as the opposite of Fly. Fly "wears off as you shed cells, with a predicted half life of about four, five years... It's someone else's, taking temporary nest." Beauregard is "Organic, farm-raised mad science": it is meant to give the recipient the potential for a power of their own. It is intravenous only - miss the vein and "it probably blows your arm off" - and free. The recruiting claim is that it raises the chance of having the potential from one in seven thousand to "a solid 30%," so a recipient plus twelve friends is a 99% chance. In the interlude closing Book 19, Hero Factory's own follow-up revises the rate to about ten to twelve percent ("small sample size and improper testing"), which leaves a group of twelve with roughly a twenty to twenty-five percent chance that nobody activates.
 
 ## Trivia
 

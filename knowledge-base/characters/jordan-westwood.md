@@ -20,7 +20,7 @@
 | **Occupation** | College student (MIT), DAAS intern |
 | **Status** | Active |
 | **First Appearance** | Chapter 7 |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Chapter 306 |
 
 ## Background
 
@@ -273,6 +273,14 @@ Beneath the sardonic exterior, Jordan carries significant emotional weight from 
     **Role:** Minor (remote)
 
     Jordan is still at MIT, overwhelmed by a flood of new physics; their quantum mirage research is in preprint. They are not coming home for winter break. Jordan sends Sam a scanned toxicology text for the Stinger investigation and mentions that Boston's mutual-aid scene "never demobilized" after the Commons bombing. After the Boston Red Shocks' rooftop rally, Jordan checks the group's network requests and confirms the tip line really goes somewhere.
+
+    After Sam is shot at City Hall, Jordan points out that the citywide juvenile-licensure review letters mean "the lists have already been made for years," and gets scolded by phone by Rachel Small for an inappropriate question in the chat ("Sorry, ma'am") (Ch. 294). Sam lists Jordan as her third emergency contact for the NSRA school review (Ch. 296). Jordan reads Patriot's ceremony invitation as a trap: "saturday is a deadline... if she does show he gets the picture" (Ch. 296).
+
+    When Sam narrows the Stinger's suppliers to a mile of Columbus Boulevard, she calls Jordan at 2 AM and tells them everything ("Love you, idiot"). Between titrations, Jordan works the public business licenses and loading permits and finds **Delaware Specimen & Supply**, a "laboratory livestock and aquatic supply" wholesaler licensed in March 2024 whose clients include Calder Supply Group - the address dead center of Sam's circles (Ch. 299).
+
+    Sam then asks Jordan to get [Dufay](dufay.md) into Aurora Springs. Jordan explains that their badge "opens a door to a room with a freezer in it" - they are a sophomore intern with active Philadelphia warrants - but they know a researcher two floors up who wrote "the only decent paper" on non-human cognition and powers (Ch. 302). DAAS won't take him, but **Aurora Springs will**; the researcher asks whether he is a tulpa, writes down the detail about his flowers, and arranges for DAAS people to handle transport and "first contact management." On the call where the Bullfrog notebooks are relayed, Jordan asks for photos of every page, "especially the ones nobody can read" (Ch. 303).
+
+    Jordan mails Sam six motion-sensing cameras "from RadioShack" before anyone knew about the egg, with a card: "DON'T put them where he can reach, i predict he will eat them" (Ch. 304). When Sam walks out of class to stop the Kingdom's attempt on Dufay, Jordan calls her school within forty minutes as a federal research office in Massachusetts, explaining that she left to save "a 'novel sentient organism under federal interest'," and has a colleague, Raj, answer the callback ("he did a voice"). The call is why Principal Heckerman gives Sam detention instead of expulsion (Ch. 306).
 
 ## Trivia
 

@@ -20,7 +20,7 @@
 | **Occupation** | Kingdom of Keys leader; licensed attorney (Columbia Law, criminal law specialty); public-facing role as a financial investor associated with Tremont & Fairfax law firm; philanthropist through Alcott & Associates |
 | **Status** | Active |
 | **First Appearance** | Interlude MR.2 (voice only); Chapter 173 (in person) |
-| **Last Appearance** | Interlude LTN.3 |
+| **Last Appearance** | Interlude "???" (slug 4023) |
 
 ## Background
 
@@ -132,15 +132,18 @@ Beneath the control, he is capable of rare but intense emotional reactions - aft
 
 ??? warning "Book 19: Front Towards Enemy"
 
-    **Role:** Supporting (Interlude LTN.3)
+    **Role:** Supporting (Interlude LTN.3 and both "???" interludes)
 
     Present as Mr. Antithesis, taking pen notes on a legal pad, at the Manhattan presentation where Mrs. Zygote ([Effie Dunham](effie-dunham.md)) and Mrs. Xenograft pitch Project Bullfrog. Effie's "boring version" of the project - generic Jump grown from cell lines in chest freezers in three cities - is aimed at his money, and her first transgenic idea is glowing moon jellies for his lobby. On the later leadership call about [Dufay](dufay.md) loose in Philadelphia, he asks whether it has commercial value; when Xenograft says "Absolutely," he decides without a vote: "We'll let it run."
 
+    In the interlude "???" (end of Part One), he tells Mrs. Zygote to "exercise your theory of mind." Project Bullfrog has drawn "the FBI, NSRA, _and_ HHS" and returned little ("WHY AM I CLEANING UP YOUR FUCKING MESS!?"). He gives her two weeks and a blank check before he will "liquidate Project Bullfrog," and threatens that if she interrupts again, "we'll get to find out what happens if our powers interact." He lays out the strategy himself: steer Dufay toward useful powers and use the glowing residue and clover pollen as lures. He cites "years of study and a law degree" and assigns [Mr. Weaponry](mr-weaponry.md) to her. Effie and Lena call him "Mr. Hot-And-Pale" behind his back (LTN.4), and his deadline falls on Monday, October 12.
+
+    In the interlude "???" (slug 4023), after Dufay's transfer to federal care, he calls Effie in over "the past month's rout" and tells her "Mr. Fairfax is fine." He hears her tally of six specimens and her plan for Dufay's programmed death, mentions a colleague's report that the creature went "Iron Giant," and accepts her unprompted resignation. He offers referrals to "other criminal syndicates," takes her briefcase of biological weapons, and grants one more week on the condition "Just don't sell us out to feds."
+
 ## Trivia
 
-- The Kingdom psych profiles list his name as "Liam Caldwell," born November 13, 1989, while his current canonical name is "Trent Fairfax." This may represent an alias, a retcon, or an in-universe discrepancy.
-- The psych profiles note his 26th birthday inspired a pact to build an organization with 26 metahuman members - one for each letter of the alphabet - which became the Kingdom's naming convention.
-- The Kingdom's first major heist occurred in Philadelphia in December 2020 according to the psych profile timeline.
+- His 26th birthday inspired a pact to build an organization with 26 metahuman members - one for each letter of the alphabet - which became the Kingdom's naming convention.
+- The Kingdom's first major heist occurred in Philadelphia in December 2020.
 - His favorite villain was Kid Miracleman from _Miracleman_, which he considered the gold standard.
 - His internal monologue at the hospital includes: "Supervillainy is the most fun a boy can have without joining a hedge fund," and "I hold no illusions about what I am. But I think 99 out of 100 Mr. Antithesises live in a much worse world than I do."
 - Interlude TF.2 opens with Pink Floyd's "Money" lyrics and closes with a spoken word excerpt from the same song's outro, framing the interlude's themes of financial power and moral accounting.

@@ -20,7 +20,7 @@
 | **Occupation** | Freelance journalist |
 | **Status** | Active |
 | **First Appearance** | Chapter 16 (mentioned), Chapter 68 (in person) |
-| **Last Appearance** | Chapter 292 |
+| **Last Appearance** | Chapter 307 (mentioned Chapter 308) |
 
 ## Background
 
@@ -93,6 +93,14 @@ Despite her forceful exterior, she demonstrates genuine emotional warmth and loy
     In Philadelphia she joins the Smalls' Wednesday dinners and reports on the ground: she finds card players connected to a victim (one keeps the shirt he wrapped the victim's hands in), texts Sam from hospital intake about a fourth victim, and tracks down a victim with an unregistered cold power. Her Stinger piece goes up on Yom Kippur and closes on the line that the people the creature hunts best "are the ones no list has ever reached" (Ch. 287-288).
 
     Her Philadelphia reporting runs in The Philadelphia Inquirer, and on September 28, 2026 the Boston Globe publishes her guest article "VYSERA & VIRTUE," reporting at least nine victims, four powered victims who lost their powers for about three hours, Vysera's undisclosed shell vendor, and foreign DNA in an excised nodule (AS.1). Congressman Braddock reads her line aloud at the congressional hearing. That morning she posts to the family chat that she is "laying low for a little bit," and the Small house turns into a phone bank of worried relatives (Ch. 292).
+
+    After the Globe piece Abigail goes dark. Aunt Rebecca calls the Globe twice and gets only "I'm fine" emails, and Rachel runs a phone bank of relatives. In the City Hall kettle Sam thinks for half a second that she sees Abby at the edge of the crowd by the 15th Street line (Ch. 293-295). Sam leaves two voicemails on her phone. The first asks how a journalist decides "when something's true enough to tell people" (Ch. 295). The second, at 2:30 AM, describes the Stinger and where its nest is under the Tacony-Palmyra Bridge, and makes Abby Sam's dead man's switch: no word in 24 hours, call Sam's parents (Ch. 299). When Clara asks whether anyone else has contacted her, Sam says no (Ch. 297).
+
+    Inside the Kingdom's frog lab, the City Hall sniper ([Mr. Weaponry](mr-weaponry.md)) knocks the helmet off the Red Shock called **Claymore**, and Sam sees Abby's face (Ch. 300). See [Claymore](claymore.md). Under a pier Abby admits she was in the middle of the Boston Common kettle a year ago, not at the edge, and activated there, losing an arm and all her hair. She calls her mother from a burner at 4 AM ("I'm safe, I love you, don't call this number"). Ben calls it "like a hostage who's also the kidnapper," and Sam tells him she hasn't heard from her cousin (Ch. 301).
+
+    Using Sam's voicemail directions, she comes to the bridge for pictures of Dufay. The cousins trade threats to tell each other's mothers, then agree on a midnight-Wednesday deadline (Ch. 302). She relays the Project Bullfrog notebook contents to the Auditors by phone (Ch. 303), and keeps her word by text at 12:14 AM (Ch. 304). Sam also lies to her parents in the hospital ("Is there anything else?" / "No.") (Ch. 305).
+
+    Before the Red Shocks leave the city she asks Sam to meet her on a Disston Street roof. Her left arm has regrown. The cousins fight without powers over whether she comes home. She lectures Sam on Pop-Pop Moe as a "neoliberal" and Mr. Genesis as the best superhero in the world, deflects about her brother Jake ("Jake can wait"), and goes silent when Sam puts Aunt Rebecca on speaker. She calls herself "a revolutionary" and leaves with the Shocks: "We'll be in touch... Promise!" (Ch. 306-307). Rebecca tells Rachel that Sam "butt dialed" her at quarter to six. Rachel asks only "Is she _alive_?", and Sam says yes. Later, a call from Rebecca reaches Rachel: "Mmhmm. Abigail?" (Ch. 308).
 
 ## Trivia
 

@@ -18,9 +18,9 @@
 | **Affiliation** | Tacony Community Center Mentorship Program |
 | **Former Affiliations** | Dr. Jensen's Superhuman Support Group |
 | **Occupation** | Student (competitive magnet school) |
-| **Status** | Active |
+| **Status** | Active (license conditionally reinstated, Book 19) |
 | **First Appearance** | Chapter 66 |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Chapter 308 |
 
 ## Background
 
@@ -117,6 +117,20 @@ She has a taste for macabre art and horror movies, a small rebellion against her
     At mentorship, Zara presses Sam on the Stinger ("is that from victimology or from observed behavior?") and concludes within seconds that it either senses power expression or something unknown. She presents a PowerPoint on silicate lattice control with a skull title slide. Her range is increasing as her control improves (Ch. 282, 287).
 
     On the evening of the congressional hearing, Zara - who never calls - phones Sam: her father went to City Hall with people from his Drexel department and has not called back, and her mother read the drug section of Abigail's article aloud that morning before going to work. She asks Sam to keep an eye on him, and Sam heads to City Hall (Ch. 292).
+
+    Sam keeps the watch Zara asked for on her father at the Monday vigil outside City Hall, where he carries a WHAT IS IN IT sign in Amina's handwriting (Ch. 293). Zara texts that the whole family will attend Wednesday's City Hall community meeting at Dilworth Park. There, Patriot relaunches Argus Corps, and when Dr. Khan asks under what statute people are detained, the shield line surges and a police officer shoves him into Amina. Zara shouts "DON'T," and every piece of glass in range - windows, lamp tops, a subway headhouse panel, visors, phones, glasses - lifts into a slow bowl roughly a hundred feet across over her family, every edge pointed away from people. Sam vaults the barricade to ground her, and Zara recognizes her. When an officer grabs Zara's arm she screams and the field bursts outward; about a thousand people take minor cuts and nobody is seriously hurt. Through the glass she can feel a sniper's scope - [Mr. Weaponry](mr-weaponry.md) - pointed at her father. Sam takes the round meant for Dr. Khan, and Zara pulls the glass into a wall between Sam and the window (Ch. 293).
+
+    Afterward she holds a waist-high ring of glass around the scene while her parents refuse Patriot's request to take her "somewhere quiet" to be evaluated; she points out the scope's location (Ch. 294). TV coverage blurs her because she is thirteen. The next morning her license is suspended for six months pending review, and Patricia Gilly takes the family's case, arranged by Rachel Small (Ch. 294). At the community center she tells Sam the terms - no power use in public, or in private where it could be witnessed - and that she cannot stop feeling the glass. She almost names Sam's identity and stops: "I'm not going to tell anybody" (Ch. 295).
+
+    Sam visits the Khans' West Philadelphia rowhouse, where Zara's room has been made shatterproof. Zara says she meant for the glass to go, "I just didn't mean for... everybody to get cut" (Ch. 306). At her administrative hearing on October 22, Sam testifies that the glass went outward, away from Zara and her father. Zara testifies that she felt "something round pressing against it like an eye" - a scope on a rifle aimed at her dad - which is news to Dr. Khan, and that she wanted to put something between the lens and him (Ch. 308). Nine days later she texts Sam a photo of the decision: conditional reinstatement of her license (Ch. 308).
+
+## Family
+
+- **Dr. Tariq Khan** - Zara's father, a Drexel engineering professor. Once refused a federal contractor's request that he design a room "that could hold a telekinetic," and says so in public at the City Hall meeting (Ch. 293). Formal and reserved; he waited an hour in the car while Zara met with Sam after her suspension, and thanked Sam "for the center" (Ch. 295). At the hearing he learns for the first time that a rifle scope had been on him (Ch. 308).
+- **Amina Khan** - Zara's mother, a hospital pharmacist who works in pharmacy scrubs. At City Hall she treats Sam's gunshot wound on the stone, overrules a Red Shocks medic's home-grown antibiotic, and threatens Patriot when he asks to take Zara (Ch. 294). At the hearing she tells Sam to eat toast (Ch. 308).
+- **Maternal grandmother** - lives with the family; stayed home from the City Hall meeting (Ch. 293).
+- **Dr. Prasad** - Dr. Khan's Drexel colleague, with him at the Monday vigil (Ch. 293).
+- **Patricia Gilly** - the family's attorney in Zara's licensure case (Ch. 294-308). See [Patricia Gilly](patricia-gilly.md).
 
 ## Trivia
 

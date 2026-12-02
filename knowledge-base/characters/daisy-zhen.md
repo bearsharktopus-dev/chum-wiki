@@ -185,6 +185,8 @@ Despite her conditioning, Daisy has shown genuine vulnerability and capacity for
 
     Does not appear. In Interlude LTN.3, Mrs. Zygote ([Effie Dunham](effie-dunham.md)) tells the Kingdom leadership that her two prepared cell lines are Mr. Nothing and Deathgirl; together with beefrog tissue they are used in Project Bullfrog to build [Dufay](dufay.md), a power-copying organism.
 
+    The Red Shocks' reading of the Project Bullfrog notebooks (303) shows that Dufay's power-taking comes from a donor written lowercase in the margin with a question mark, "deathgirl," as "D-line, stable, passage nineteen" - a cell line cultured for a long time. Sam connects it to the Daedalus breakout. Lily wants someone to tell Daisy's mother. In Chapter 306, Patricia Gilly confirms she represents the Zhen family, and Sam tells her the notebooks indicate the Stinger carries Daisy's cells; Gilly asks for pictures sent to her office.
+
 ## Trivia
 
 - Mudslide insisted on taking Daisy's personal belongings during the extraction to keep her calm.

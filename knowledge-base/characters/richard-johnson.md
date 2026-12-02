@@ -1,6 +1,6 @@
 # Richard Johnson
 
-> Bald, barrel-chested, piercing blue eyes. Leader of the government-sanctioned superhero team Argus Corps and former head of the vigilante group Pattinson's Pals, operating as a peak-human enforcer with deep ties to anti-vigilante politics, a documented history of war crimes through Project Titan, and a growing suspicion of his own handler, Maya Richardson.
+> Bald, barrel-chested, piercing blue eyes. Leader of the government-sanctioned superhero team Argus Corps and former head of the vigilante group Pattinson's Pals, operating as a peak-human enforcer with deep ties to anti-vigilante politics, a documented history of war crimes through Project Titan, and a long-running suspicion of his former handler, Maya Richardson. In September 2026 he relaunched Argus Corps as a partner of the Philadelphia Police.
 
 ## Infobox
 
@@ -20,7 +20,7 @@
 | **Occupation** | Government-sanctioned superhero, former military, high school dropout |
 | **Status** | Active |
 | **First Appearance** | Chapter 104 |
-| **Last Appearance** | Ongoing |
+| **Last Appearance** | Chapter 308 |
 
 ## Background
 
@@ -187,6 +187,15 @@ Despite this, Richard is not a simple brute. He operates according to a genuine,
 
     At the Argus Corps oversight transition meeting (Interlude MR.10), Councilman Davis's coalition of five council members has voted to transition Argus Corps oversight away from Maya, with Silverstein co-sponsoring the motion. Patriot addresses Councilman Silverstein directly rather than Maya when giving operational updates - a significant behavioral shift indicating he now recognizes the new chain of command and has stopped treating Maya as the relevant authority in the room. Jett has been watching Maya differently for two weeks since Patriot started asking budget questions. Maya internally observes: "That's the problem with building a weapon. Eventually, it develops opinions about who it should be pointed at."
 
+??? warning "Book 19: Front Towards Enemy"
+
+    **Role:** Supporting
+
+    Patriot relaunches **Argus Corps** at a City Hall community meeting at Dilworth Park on September 30, 2026, now in a plate carrier and helmet, flanked by Parabellum, Razor (Rashad Jackson), and a new member, Lady Blitzkrieg. He announces that Argus Corps will work "hand in hand" with the Philadelphia Police, with backing from the Mayor, the Police Commissioner, and Councilman Silverstein, and declares the end of the Philadelphia vigilante: "Go home. Take the mask off. Let the adults work." Heckled by the Red Shocks' Colonel as "the Kingdom's dog for a year and a half," he says publicly that "Maya Richardson isn't here because I removed her." Asked by Dr. Tariq Khan who reviews detentions, he confirms that dangerous individuals, telekinetics included, are held in NSRA-standard facilities (Ch. 293).
+
+    After Zara Khan's glass burst and the shot from the sniper, [Mr. Weaponry](mr-weaponry.md), that Sam takes for Dr. Khan, Patriot kneels by Zara ("kiddo, you did good") and asks to take her somewhere to be evaluated by "my people"; her parents refuse. When Zara points out the scope, he radios Parabellum to search the upper floors and remarks, "Thought that was for me" (Ch. 294).
+
+    At a press conference he says "Miss Megalodon is alive," that "a seventeen-year-old girl should not have been the one standing in that line," and invites her to an Argus/city public safety ceremony on October 10 with no questions and no unmasking (Ch. 296). She skips it; he thanks her from the stage anyway (Ch. 297) and leaves a voicemail from a 215 number - not recruitment, not a photo op, just an offer to talk - and says he won't call again (Ch. 301). He sits in the back of Zara Khan's licensure hearing taking notes, and on the way out says only "Ms. Small" with a nod (Ch. 308).
 
 ## Trivia
 
